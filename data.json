@@ -1521,7 +1521,7 @@
         "fonte": "auto"
       },
       {
-        "atual": 9,
+        "atual": 10,
         "meta": 30,
         "em": "30/11",
         "b": "Clientes",
@@ -1556,7 +1556,7 @@
         "fonte": "manual"
       },
       {
-        "atual": 5.5,
+        "atual": 6.5,
         "meta": 7,
         "pre": "+",
         "un": " p.p.",
@@ -1564,9 +1564,9 @@
         "taxa": true,
         "faltaUn": " p.p.",
         "base": 68,
-        "nivel": 73.5,
-        "nota": "68% → 73,5%",
-        "em": "26/11",
+        "nivel": 74.5,
+        "nota": "68% → 74,5%",
+        "em": "30/11",
         "b": "de crescimento",
         "t": "no limite de crédito em uso",
         "fonte": "cr2"
