@@ -286,7 +286,6 @@
       },
       {
         "name": "Parcerias · Onboarding",
-        "empilhar": true,
         "sellers": [
           {
             "name": "Julia Porto",
@@ -325,28 +324,8 @@
           }
         ],
         "selo": "Meta batida",
-        "seloAte": "2026-11-30"
-      },
-      {
-        "name": "Frete",
-        "empilhar": true,
-        "sellers": [
-          {
-            "name": "Luciana Turisco",
-            "color": "var(--sky)",
-            "photo": "https://avatars.slack-edge.com/2026-07-06/11523554386418_8ca4e2220136e060a41f_512.png"
-          }
-        ],
-        "metrics": [
-          {
-            "value": "62",
-            "label": "Containers embarcados"
-          },
-          {
-            "value": "1",
-            "label": "Cliente novo"
-          }
-        ]
+        "seloAte": "2026-11-30",
+        "empilhar": true
       },
       {
         "name": "Câmbio",
@@ -380,6 +359,27 @@
             "label": "Transações"
           }
         ]
+      },
+      {
+        "name": "Frete",
+        "sellers": [
+          {
+            "name": "Luciana Turisco",
+            "color": "var(--sky)",
+            "photo": "https://avatars.slack-edge.com/2026-07-06/11523554386418_8ca4e2220136e060a41f_512.png"
+          }
+        ],
+        "metrics": [
+          {
+            "value": "23",
+            "label": "Containers embarcados"
+          },
+          {
+            "value": "1",
+            "label": "Cliente novo"
+          }
+        ],
+        "empilhar": true
       }
     ]
   },
