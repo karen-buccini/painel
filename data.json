@@ -213,15 +213,9 @@
     "eyebrow": "Forecasting closing",
     "showMonth": true,
     "subtitle": "Proposta em aprovação · Abertura de conta · Aguardando ativação",
-    "quenteTotal": 500000,
-    "mornoTotal": 7500000,
+    "quenteTotal": 0,
+    "mornoTotal": 6500000,
     "top3": [
-      {
-        "name": "Vergus Export Import",
-        "value": 500000,
-        "temp": "quente",
-        "owner": "Josemir Sousa"
-      },
       {
         "name": "Green Place",
         "value": 5000000,
@@ -229,10 +223,16 @@
         "owner": "Cecília Moreira"
       },
       {
-        "name": "Harpia Importadora e Distribuidora",
+        "name": "Esfera Distribuidora de Geradores",
         "value": 1000000,
         "temp": "morno",
-        "owner": "Cecília Moreira"
+        "owner": "Kaio Oliveira"
+      },
+      {
+        "name": "Kgepel Papeis",
+        "value": 500000,
+        "temp": "morno",
+        "owner": "Josemir Sousa"
       }
     ]
   },
@@ -351,7 +351,7 @@
         ],
         "metrics": [
           {
-            "value": "16",
+            "value": "17",
             "label": "Containers embarcados"
           },
           {
@@ -400,9 +400,9 @@
     "duration": 18000,
     "eyebrow": "Parceiros",
     "showMonth": true,
-    "reservas": 179,
+    "reservas": 180,
     "parceirosReservaram": 51,
-    "oportunidades": 29,
+    "oportunidades": 30,
     "rankings": [
       {
         "titulo": "Reservas no mês",
@@ -449,6 +449,12 @@
         "titulo": "Ativações no mês",
         "tipo": "ativacoes",
         "lista": [
+          {
+            "name": "Target Business Solutions",
+            "ativacoes": 1,
+            "volume": 400004,
+            "logo": "logos/target.png"
+          },
           {
             "name": "Valor Capital",
             "ativacoes": 1,
