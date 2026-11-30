@@ -287,7 +287,9 @@
             "photo": "https://avatars.slack-edge.com/2026-07-27/11667432337943_1d36f0d0eb8c7a0aeda4_original.png",
             "metricLabel": "oportunidades"
           }
-        ]
+        ],
+        "selo": "Meta batida",
+        "seloAte": "2026-11-30"
       },
       {
         "name": "Retargeting",

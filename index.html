@@ -658,6 +658,11 @@ html,body{
 .division-grid.com-pilha{flex:1 1 auto;min-height:0;grid-template-rows:minmax(0,1fr);}
 .division-col{display:flex;flex-direction:column;gap:clamp(10px,14px,14px);min-width:0;min-height:0;}
 .division-col > .division-card{flex:1 1 0;}
+/* Card com meta batida fica do tamanho do próprio conteúdo (com a faixa) e o
+   outro card da coluna ocupa o resto: assim a faixa não é cortada. */
+.division-col > .division-card.com-selo{flex:0 0 auto;}
+.division-card.com-selo .mini-row{padding:6px 0;}
+.division-card.com-selo .division-title{margin-bottom:8px;}
 .division-card{
   background:var(--panel);border:1px solid var(--panel-line);
   border-radius:16px;padding:clamp(14px,20.5px,20px);
@@ -691,7 +696,7 @@ html,body{
 }
 @keyframes selo-pulso{0%,100%{opacity:0.2}50%{opacity:1}}
 .div-meta-batida{
-  overflow:hidden;margin-top:12px;padding:8px 12px;border-radius:12px;
+  overflow:hidden;margin-top:10px;padding:6px 12px;border-radius:12px;
   background:linear-gradient(135deg,#28B665,#1F9A55);
   color:#fff;text-align:center;font-family:var(--font);
   font-size:clamp(16px,19px,22px);font-weight:700;letter-spacing:0.08em;text-transform:uppercase;
@@ -1252,7 +1257,7 @@ function isSlideActive(s){
 //
 // IMPORTANTE: ao mexer no index.html, troque a data/número abaixo. É ela que
 // avisa às telas abertas que existe coisa nova.
-const VERSAO_PAINEL = /* versao-do-painel */ '2026-11-29-01';
+const VERSAO_PAINEL = /* versao-do-painel */ '2026-11-29-02';
 
 async function conferirVersaoDoPainel(){
   try{
