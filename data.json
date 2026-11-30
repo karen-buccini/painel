@@ -3,6 +3,25 @@
     "type": "celebration",
     "duration": 16000,
     "eyebrow": "Novo cliente ativado",
+    "client": "Vergus Export Import",
+    "pessoas": [
+      {
+        "name": "Josemir Sousa",
+        "photo": "https://avatars.slack-edge.com/2026-09-14/12061519280530_9c39dcc45d46e52e9656_512.jpg"
+      },
+      {
+        "name": "Joana Lopes",
+        "photo": "https://avatars.slack-edge.com/2026-10-05/12228536116099_d2e04b5d768706e2b716_512.png"
+      }
+    ],
+    "valorAtivado": 400004,
+    "limiteAprovado": 500000,
+    "visivelAte": "2026-12-07"
+  },
+  {
+    "type": "celebration",
+    "duration": 16000,
+    "eyebrow": "Novo cliente ativado",
     "client": "Customs Importação e Exportação",
     "pessoas": [
       {
@@ -43,10 +62,11 @@
     "eyebrow": "Progresso da meta",
     "showMonth": true,
     "metaValor": 16000000,
-    "atual": 3560090,
-    "clientesAtivados": 2,
+    "atual": 3960094,
+    "clientesAtivados": 3,
     "clientesLista": [
       "Veel Trade (grupo Cecil) - Sociedade Catarinense de Comércio, Imp. e Exp.",
+      "Vergus Export Import",
       "Customs Importacao Exportacao Consultoria e Assessoria"
     ],
     "periodo": "2026-11"
@@ -232,6 +252,13 @@
             "deals": 1,
             "color": "#9B8CFF",
             "photo": "https://avatars.slack-edge.com/2026-08-28/11929341580899_ad448f83f67214a68488_512.jpg"
+          },
+          {
+            "name": "Josemir Sousa",
+            "value": 400004,
+            "deals": 1,
+            "color": "#9B8CFF",
+            "photo": "https://avatars.slack-edge.com/2026-09-14/12061519280530_9c39dcc45d46e52e9656_512.jpg"
           },
           {
             "name": "Kaio Oliveira",
