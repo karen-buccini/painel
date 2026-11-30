@@ -711,6 +711,8 @@ html,body{
 @keyframes selo-pulo{0%,45%,100%{transform:scale(1)}55%{transform:scale(1.06)}65%{transform:scale(0.98)}75%{transform:scale(1.02)}}
 @keyframes selo-brilho{0%,40%{left:-60%}75%,100%{left:130%}}
 @keyframes selo-trofeu{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(12deg)}}
+.div-meta-batida .trofeu.sino{transform-origin:50% 8%;animation:selo-sino 0.9s ease-in-out infinite;}
+@keyframes selo-sino{0%,50%,100%{transform:rotate(0)}10%{transform:rotate(18deg)}20%{transform:rotate(-16deg)}30%{transform:rotate(12deg)}40%{transform:rotate(-8deg)}}
 .division-title .div-sub{
   display:block;margin-top:2px;
   font-size:0.78em;letter-spacing:0.04em;text-transform:none;
@@ -1257,7 +1259,7 @@ function isSlideActive(s){
 //
 // IMPORTANTE: ao mexer no index.html, troque a data/número abaixo. É ela que
 // avisa às telas abertas que existe coisa nova.
-const VERSAO_PAINEL = /* versao-do-painel */ '2026-11-29-02';
+const VERSAO_PAINEL = /* versao-do-painel */ '2026-11-30-01';
 
 async function conferirVersaoDoPainel(){
   try{
@@ -1881,7 +1883,7 @@ function renderSlide(s){
                 `}
                 <div class="mini-value">${v.value ? fmtBRL(v.value) : (v.oportunidades!=null ? `${v.oportunidades.toLocaleString('pt-BR')} ${rotuloMetrica(v.oportunidades, v.metricLabel)}` : '')}</div>
               </div>`).join('') : (div.metrics ? '' : `<div class="division-empty">Em apuração</div>`)}
-            ${seloAtivo(div) ? `<div class="div-meta-batida"><span class="trofeu">🏆</span> ${div.selo}! <span class="trofeu">🎉</span></div>` : ''}
+            ${seloAtivo(div) ? `<div class="div-meta-batida"><span class="trofeu sino">🔔</span> ${div.selo}! <span class="trofeu">🎉</span></div>` : ''}
             ${div.metrics ? `<div class="div-metrics">${div.metrics.map(m=>`<div class="div-metric"><span class="v">${m.value}</span><span class="l">${m.label}</span></div>`).join('')}</div>` : ''}
           </div>`;
         }).join('')}</div>`).join('')}
