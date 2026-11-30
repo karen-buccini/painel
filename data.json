@@ -425,7 +425,8 @@
           {
             "name": "Valor Capital",
             "ativacoes": 1,
-            "volume": 286817
+            "volume": 286817,
+            "logo": "logos/valor-capital.png"
           }
         ]
       },
