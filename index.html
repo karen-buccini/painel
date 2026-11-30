@@ -673,6 +673,39 @@ html,body{
 .division-title::before{content:'';width:14px;height:2px;background:var(--gold);display:inline-block;flex-shrink:0;margin-top:0.62em;}
 /* "Parcerias · Onboarding": o que vem depois do · fica numa
    segunda linha, menor e sem caixa alta, como subtítulo de "Parcerias". */
+/* Meta batida num card do Desempenho: vem do campo "selo" da divisão no
+   data.json e some depois de "seloAte" (data ISO), para não virar o mês.
+   Confete caindo dentro do card (atrás do texto), borda verde pulsando e
+   uma faixa com a mensagem embaixo. Só transform/opacity animam. */
+.division-card.com-selo{position:relative;overflow:hidden;border-color:rgba(40,182,101,0.65);}
+.division-card.com-selo > :not(.confetti){position:relative;z-index:1;}
+.division-card.com-selo .confetti{z-index:0;opacity:0.75;animation-name:fall-card;}
+@keyframes fall-card{
+  0%{transform:translateY(-30px) rotate(0deg);}
+  100%{transform:translateY(340px) rotate(420deg);}
+}
+.division-card.com-selo::after{
+  content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:2;
+  box-shadow:inset 0 0 0 2px rgba(40,182,101,0.7),inset 0 0 22px rgba(40,182,101,0.35);
+  opacity:0;animation:selo-pulso 2.4s ease-in-out infinite;
+}
+@keyframes selo-pulso{0%,100%{opacity:0.2}50%{opacity:1}}
+.div-meta-batida{
+  overflow:hidden;margin-top:12px;padding:8px 12px;border-radius:12px;
+  background:linear-gradient(135deg,#28B665,#1F9A55);
+  color:#fff;text-align:center;font-family:var(--font);
+  font-size:clamp(16px,19px,22px);font-weight:700;letter-spacing:0.08em;text-transform:uppercase;
+  animation:selo-pulo 2.4s ease-in-out infinite;
+}
+.div-meta-batida::after{
+  content:'';position:absolute;top:0;bottom:0;left:-60%;width:40%;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,0.7),transparent);
+  transform:skewX(-20deg);animation:selo-brilho 2.4s ease-in-out infinite;
+}
+.div-meta-batida .trofeu{display:inline-block;transform-origin:50% 90%;animation:selo-trofeu 1.2s ease-in-out infinite;}
+@keyframes selo-pulo{0%,45%,100%{transform:scale(1)}55%{transform:scale(1.06)}65%{transform:scale(0.98)}75%{transform:scale(1.02)}}
+@keyframes selo-brilho{0%,40%{left:-60%}75%,100%{left:130%}}
+@keyframes selo-trofeu{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(12deg)}}
 .division-title .div-sub{
   display:block;margin-top:2px;
   font-size:0.78em;letter-spacing:0.04em;text-transform:none;
@@ -1219,7 +1252,7 @@ function isSlideActive(s){
 //
 // IMPORTANTE: ao mexer no index.html, troque a data/número abaixo. É ela que
 // avisa às telas abertas que existe coisa nova.
-const VERSAO_PAINEL = /* versao-do-painel */ '2026-11-24-04';
+const VERSAO_PAINEL = /* versao-do-painel */ '2026-11-29-01';
 
 async function conferirVersaoDoPainel(){
   try{
@@ -1821,7 +1854,8 @@ function renderSlide(s){
         ${colunas.map(col=>`<div class="division-col">${col.map(div=>{
           const sorted = [...div.sellers].sort((a,b)=> score(b)-score(a));
           return `
-          <div class="division-card">
+          <div class="division-card${seloAtivo(div) ? ' com-selo' : ''}">
+            ${seloAtivo(div) ? confeteDoCard() : ''}
             <div class="division-title">${tituloDivisao(div.name)}</div>
             ${sorted.length ? sorted.map((v,i)=>`
               <div class="mini-row">
@@ -1842,6 +1876,7 @@ function renderSlide(s){
                 `}
                 <div class="mini-value">${v.value ? fmtBRL(v.value) : (v.oportunidades!=null ? `${v.oportunidades.toLocaleString('pt-BR')} ${rotuloMetrica(v.oportunidades, v.metricLabel)}` : '')}</div>
               </div>`).join('') : (div.metrics ? '' : `<div class="division-empty">Em apuração</div>`)}
+            ${seloAtivo(div) ? `<div class="div-meta-batida"><span class="trofeu">🏆</span> ${div.selo}! <span class="trofeu">🎉</span></div>` : ''}
             ${div.metrics ? `<div class="div-metrics">${div.metrics.map(m=>`<div class="div-metric"><span class="v">${m.value}</span><span class="l">${m.label}</span></div>`).join('')}</div>` : ''}
           </div>`;
         }).join('')}</div>`).join('')}
@@ -1896,6 +1931,20 @@ function renderSlide(s){
 // dia dele é anterior a hoje em São Paulo. No dia do evento ele ainda aparece.
 // Sem ano na data: uma data mais de seis meses para trás é do ano que vem
 // (em dezembro, "15/01" é janeiro seguinte).
+function seloAtivo(div){
+  if(!div.selo) return false;
+  return !(div.seloAte && Date.now() > new Date(div.seloAte + 'T23:59:59-03:00').getTime());
+}
+// Confete do card com meta batida: delay negativo para já começar caindo.
+function confeteDoCard(){
+  const cores=['var(--gold)','var(--mint)','var(--coral)','var(--sky)','#9B8CFF'];
+  let html='';
+  for(let i=0;i<18;i++){
+    const tam = 5+Math.random()*6;
+    html += `<div class="confetti" style="left:${Math.random()*100}%;width:${tam}px;height:${tam*1.6}px;background:${cores[i%cores.length]};animation-duration:${2.6+Math.random()*2.4}s;animation-delay:-${Math.random()*5}s;"></div>`;
+  }
+  return html;
+}
 function tituloDivisao(nome){
   const [principal, ...resto] = String(nome).split(' · ');
   return resto.length ? `<span>${principal}<span class="div-sub">${resto.join(' · ')}</span></span>` : nome;
