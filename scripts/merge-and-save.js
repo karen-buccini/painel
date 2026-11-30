@@ -295,8 +295,20 @@ function main() {
         retg.sellers = [];
       }
     }
-    // Frete continua por contagem: a coluna mostra uma pessoa so, fixa.
-    atualizarContagem(findDivision(slides, 'Frete'), hubspot.frete);
+    // Frete: a meta tem duas partes, containers embarcados e clientes novos
+    // (primeiro embarque no mês). A coluna mostra a pessoa fixa do data.json
+    // e as duas métricas embaixo, como no Câmbio.
+    const freteDiv = findDivision(slides, 'Frete');
+    const fr = hubspot.frete;
+    if (freteDiv && fr && typeof fr === 'object') {
+      for (const v of freteDiv.sellers || []) { delete v.oportunidades; delete v.metricLabel; }
+      freteDiv.metrics = [
+        { value: String(fr.containers), label: fr.containers === 1 ? 'Container embarcado' : 'Containers embarcados' },
+        { value: String(fr.clientesNovos), label: fr.clientesNovos === 1 ? 'Cliente novo' : 'Clientes novos' },
+      ];
+    } else {
+      atualizarContagem(freteDiv, fr);
+    }
     // Câmbio mostra três métricas (volume, clientes, transações),
     // lidas das empresas no HubSpot, como no artefato "Reciprocidade de
     // câmbio". Se a leitura falhou, a coluna fica como estava; no começo do

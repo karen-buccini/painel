@@ -596,22 +596,108 @@ async function parceiros() {
 }
 
 /**
- * Frete — relatório 168980717 ("Negócios com Embarques Confirmados - mês").
+ * Empresa de cada negócio (associação negócio -> empresa, API v4). Devolve
+ * { idDoNegocio: idDaEmpresa }. Se a leitura falhar, devolve null e quem
+ * chamou usa o nome do negócio no lugar.
+ */
+async function empresasDosNegocios(ids) {
+  const mapa = {};
+  for (let i = 0; i < ids.length; i += 100) {
+    const lote = ids.slice(i, i + 100);
+    let ok = false;
+    for (let tentativa = 1; tentativa <= 6; tentativa++) {
+      const res = await fetch(`${BASE}/crm/v4/associations/deals/companies/batch/read`, {
+        method: 'POST',
+        headers: { Authorization: `Bearer ${TOKEN}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ inputs: lote.map((id) => ({ id: String(id) })) }),
+      });
+      if (res.ok) {
+        const dados = await res.json();
+        for (const r of dados.results || []) {
+          const para = (r.to || [])[0];
+          if (para) mapa[String(r.from.id)] = String(para.toObjectId);
+        }
+        ok = true;
+        break;
+      }
+      if (res.status === 429 || res.status >= 500) {
+        await new Promise((r) => setTimeout(r, 1000 * 2 ** (tentativa - 1)));
+        continue;
+      }
+      console.error(`Aviso: associações negócio->empresa recusadas (HubSpot ${res.status}); uso o nome do negócio.`);
+      return null;
+    }
+    if (!ok) return null;
+  }
+  return mapa;
+}
+
+// Nome do negócio como chave do cliente quando não há empresa associada:
+// " HOMENOW- " e "HOMENOW" viram a mesma coisa.
+const chaveNome = (n) => String(n || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+  .toUpperCase().replace(/[^A-Z0-9]+/g, ' ').trim();
+
+/**
+ * Frete — a meta tem duas partes (Karen, 29/11/2026):
+ *  - containers embarcados no mês: soma de "Quantidade de container" dos
+ *    negócios com embarque confirmado no mês (negócio sem o campo conta 1);
+ *  - clientes novos: empresas que embarcaram no mês e nunca tinham embarcado
+ *    antes do mês.
  *
- * O recorte é por closedate, não por createdate. Com createdate o painel
- * mostrava 12 onde o relatório mostrava 14.
+ * O mês é o do relatório 168980717 ("Negócios com Embarques Confirmados -
+ * mês"): pipeline Frete, etapa Embarque confirmado, recorte por closedate
+ * (com createdate o painel mostrava 12 onde o relatório mostrava 14).
+ *
+ * "Já embarcou antes" vale para qualquer negócio do pipeline Frete que está na
+ * etapa de embarque com closedate antes do mês, ou que entrou nessa etapa antes
+ * do mês e depois mudou de etapa. O cliente é a empresa associada ao negócio;
+ * sem empresa, o nome do negócio.
  */
 async function frete() {
   const p = mesVigente();
-  const negocios = await buscarNegocios(
+  const props = ['dealname', 'closedate', 'quantidade_de_container', 'hs_v2_date_entered_' + STAGE_EMBARQUE];
+  const doMes = await buscarNegocios(
     [
       { propertyName: 'pipeline', operator: 'IN', values: [PIPELINES.FRETE] },
       { propertyName: 'dealstage', operator: 'IN', values: [STAGE_EMBARQUE] },
       { propertyName: 'closedate', operator: 'BETWEEN', value: p.inicioHora, highValue: p.fimHora },
     ],
-    ['dealname']
+    props
   );
-  return negocios.length;
+  const antesNaEtapa = await buscarNegocios(
+    [
+      { propertyName: 'pipeline', operator: 'IN', values: [PIPELINES.FRETE] },
+      { propertyName: 'dealstage', operator: 'IN', values: [STAGE_EMBARQUE] },
+      { propertyName: 'closedate', operator: 'LT', value: p.inicioHora },
+    ],
+    props
+  );
+  const antesPassaram = await buscarNegocios(
+    [
+      { propertyName: 'pipeline', operator: 'IN', values: [PIPELINES.FRETE] },
+      { propertyName: 'hs_v2_date_entered_' + STAGE_EMBARQUE, operator: 'LT', value: p.inicioHora },
+    ],
+    props
+  );
+  const antes = [...antesNaEtapa, ...antesPassaram];
+
+  const containers = doMes.reduce((s, d) => s + (num(d.properties.quantidade_de_container) || 1), 0);
+
+  const empresas = await empresasDosNegocios([...doMes, ...antes].map((d) => d.id));
+  const cliente = (d) => (empresas && empresas[String(d.id)]) || 'nome:' + chaveNome(d.properties.dealname);
+  const jaEmbarcou = new Set(antes.map(cliente));
+  const novos = new Map();
+  for (const d of doMes) {
+    const c = cliente(d);
+    if (!jaEmbarcou.has(c) && !novos.has(c)) novos.set(c, String(d.properties.dealname || '').trim());
+  }
+
+  return {
+    embarques: doMes.length,
+    containers,
+    clientesNovos: novos.size,
+    clientesNovosNomes: [...novos.values()],
+  };
 }
 
 /* --------------------------------------------------------------------- */
@@ -653,7 +739,7 @@ async function main() {
   // aparece quando alguem nota a coluna sumida na TV.
   console.error(`[${p.ano}-${String(p.mes).padStart(2,"0")}] ativacoes=${ativados.clientesAtivados} ` +
     `closing=${closing.top3.length} farmer=${Object.entries(farmer).map(([k,v])=>k+":"+v.length).join(",")} ` +
-    `parcerias=${farmingParcerias.length} retargeting=${retg.length} frete=${frt} ` +
+    `parcerias=${farmingParcerias.length} retargeting=${retg.length} frete=${frt.containers}cont/${frt.clientesNovos}novos ` +
     `credito=${credito ? credito.quantidade + ':' + credito.valor : 'falhou'} ` +
     `parceiros=${parc ? parc.reservas + '/' + parc.oportunidades : 'falhou'} ` +
     `cambio=${cbo ? cbo.clientes + ':' + Math.round(cbo.volume) : 'falhou'}`);
