@@ -377,7 +377,8 @@ async function forecastingFarmer() {
  * os demais valem 1.
  */
 // 82184823 = Amanda Pczbiowski (onboarding, incluída pela Karen em 18/11).
-const BDR_FARMING = ['2069515993', '83054562', '85322310', '1566756950', '98365645', '82184823'];
+// 100490438 = Joana Lopes (time de parcerias farming, incluída pela Karen em 30/11).
+const BDR_FARMING = ['2069515993', '83054562', '85322310', '1566756950', '98365645', '82184823', '100490438'];
 
 async function parceriasFarming() {
   const p = mesVigente();
