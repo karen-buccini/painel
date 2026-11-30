@@ -1587,19 +1587,19 @@
         "fonte": "hubspot"
       },
       {
-        "atual": 0.17,
+        "atual": -0.33,
         "meta": 0.67,
         "un": " p.p.",
         "acumulado": true,
         "taxa": true,
         "faltaUn": " p.p.",
         "base": 2.67,
-        "nivel": 2.5,
+        "nivel": 3,
         "corTeto": 2,
         "mostraNivel": true,
         "metaTxt": "até 2%",
-        "nota": "reduziu 0,17 de 0,67 p.p.",
-        "em": "23/11",
+        "nota": "subiu 0,33 p.p. · meta: reduzir 0,67",
+        "em": "30/11",
         "b": "de inadimplência",
         "t": "acima de 90 dias",
         "fonte": "cr2"
