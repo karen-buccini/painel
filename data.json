@@ -214,27 +214,8 @@
     "showMonth": true,
     "subtitle": "Proposta em aprovação · Abertura de conta · Aguardando ativação",
     "quenteTotal": 0,
-    "mornoTotal": 6500000,
-    "top3": [
-      {
-        "name": "Green Place",
-        "value": 5000000,
-        "temp": "morno",
-        "owner": "Cecília Moreira"
-      },
-      {
-        "name": "Esfera Distribuidora de Geradores",
-        "value": 1000000,
-        "temp": "morno",
-        "owner": "Kaio Oliveira"
-      },
-      {
-        "name": "Kgepel Papeis",
-        "value": 500000,
-        "temp": "morno",
-        "owner": "Josemir Sousa"
-      }
-    ]
+    "mornoTotal": 0,
+    "top3": []
   },
   {
     "type": "ranking",
@@ -288,6 +269,13 @@
             "metricLabel": "oportunidades"
           },
           {
+            "name": "Joana Lopes",
+            "oportunidades": 4.5,
+            "color": "var(--mint)",
+            "photo": "https://avatars.slack-edge.com/2026-10-05/12228536116099_d2e04b5d768706e2b716_512.png",
+            "metricLabel": "oportunidades"
+          },
+          {
             "name": "Raquel Figueiredo",
             "oportunidades": 4,
             "color": "var(--sky)",
@@ -302,7 +290,7 @@
         "sellers": [
           {
             "name": "Julia Porto",
-            "oportunidades": 6,
+            "oportunidades": 6.5,
             "color": "var(--gold)",
             "photo": "https://avatars.slack-edge.com/2026-07-27/11681187214774_4d65265aedf197015d18_512.png",
             "metricLabel": "oportunidades"
@@ -351,7 +339,7 @@
         ],
         "metrics": [
           {
-            "value": "17",
+            "value": "62",
             "label": "Containers embarcados"
           },
           {
@@ -400,9 +388,9 @@
     "duration": 18000,
     "eyebrow": "Parceiros",
     "showMonth": true,
-    "reservas": 180,
-    "parceirosReservaram": 51,
-    "oportunidades": 30,
+    "reservas": 182,
+    "parceirosReservaram": 52,
+    "oportunidades": 32,
     "rankings": [
       {
         "titulo": "Reservas no mês",
