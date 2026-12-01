@@ -1378,9 +1378,9 @@
     "sub": "Trazer novos importadores em ritmo acelerado.",
     "krs": [
       {
-        "atual": 29,
+        "atual": 30,
         "meta": 22,
-        "em": "30/11",
+        "em": "01/12",
         "b": "Parceiros",
         "t": "gerando oportunidades",
         "fonte": "auto"
@@ -1388,7 +1388,7 @@
       {
         "atual": 3,
         "meta": 5,
-        "em": "30/11",
+        "em": "01/12",
         "b": "Tradings",
         "t": "gerando oportunidades",
         "fonte": "auto"
@@ -1396,7 +1396,7 @@
       {
         "atual": 13,
         "meta": 20,
-        "em": "30/11",
+        "em": "01/12",
         "b": "Oportunidades",
         "t": "via retargeting",
         "fonte": "auto"
@@ -1404,7 +1404,7 @@
       {
         "atual": 10,
         "meta": 30,
-        "em": "30/11",
+        "em": "01/12",
         "b": "Clientes",
         "t": "ativados no trimestre",
         "fonte": "auto"
@@ -1412,7 +1412,7 @@
       {
         "atual": 2,
         "meta": 6,
-        "em": "30/11",
+        "em": "01/12",
         "b": "Ativações",
         "t": "acima de R$ 2,5M",
         "fonte": "auto"
@@ -1468,7 +1468,7 @@
         "meta": 50,
         "un": "%",
         "nota": "2 de 10 empresas",
-        "em": "30/11",
+        "em": "01/12",
         "b": "das renegociações",
         "t": "com cross-sell ou nova taxa",
         "fonte": "hubspot"
@@ -1566,11 +1566,11 @@
         "fonte": "mkt"
       },
       {
-        "atual": 351,
+        "atual": 358,
         "meta": 1700,
         "pre": "+",
-        "nota": "8.579 em 30/11 · partida 8.228",
-        "em": "30/11",
+        "nota": "8.586 em 01/12 · partida 8.228",
+        "em": "01/12",
         "b": "novos seguidores",
         "t": "no Instagram + LinkedIn",
         "fonte": "auto"
