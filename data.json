@@ -62,14 +62,10 @@
     "eyebrow": "Progresso da meta",
     "showMonth": true,
     "metaValor": 16000000,
-    "atual": 3960094,
-    "clientesAtivados": 3,
-    "clientesLista": [
-      "Veel Trade (grupo Cecil) - Sociedade Catarinense de Comércio, Imp. e Exp.",
-      "Vergus Export Import",
-      "Customs Importacao Exportacao Consultoria e Assessoria"
-    ],
-    "periodo": "2026-11"
+    "atual": 0,
+    "clientesAtivados": 0,
+    "clientesLista": [],
+    "periodo": "2026-12"
   },
   {
     "type": "wallet",
@@ -213,9 +209,28 @@
     "eyebrow": "Forecasting closing",
     "showMonth": true,
     "subtitle": "Proposta em aprovação · Abertura de conta · Aguardando ativação",
-    "quenteTotal": 0,
-    "mornoTotal": 0,
-    "top3": []
+    "quenteTotal": 5500000,
+    "mornoTotal": 18075000,
+    "top3": [
+      {
+        "name": "Dsplastic Indústria e Comércio de Embalagens",
+        "value": 5000000,
+        "temp": "quente",
+        "owner": "Cecília Moreira"
+      },
+      {
+        "name": "Lifemed Industrial de Equipamentos e Artigos Médicos e Hospitalares",
+        "value": 500000,
+        "temp": "quente",
+        "owner": "Cecília Moreira"
+      },
+      {
+        "name": "Green Place",
+        "value": 5000000,
+        "temp": "morno",
+        "owner": "Cecília Moreira"
+      }
+    ]
   },
   {
     "type": "ranking",
@@ -226,29 +241,7 @@
     "divisions": [
       {
         "name": "Closing",
-        "sellers": [
-          {
-            "name": "Fernando Velloso",
-            "value": 3273273,
-            "deals": 1,
-            "color": "#9B8CFF",
-            "photo": "https://avatars.slack-edge.com/2026-08-28/11929341580899_ad448f83f67214a68488_512.jpg"
-          },
-          {
-            "name": "Josemir Sousa",
-            "value": 400004,
-            "deals": 1,
-            "color": "#9B8CFF",
-            "photo": "https://avatars.slack-edge.com/2026-09-14/12061519280530_9c39dcc45d46e52e9656_512.jpg"
-          },
-          {
-            "name": "Kaio Oliveira",
-            "value": 286817,
-            "deals": 1,
-            "color": "var(--gold)",
-            "photo": "https://avatars.slack-edge.com/2024-10-22/7905267593719_af4e22e63399aa29662c_512.jpg"
-          }
-        ]
+        "sellers": []
       }
     ]
   },
@@ -260,69 +253,17 @@
     "divisions": [
       {
         "name": "Parcerias · Farming",
-        "sellers": [
-          {
-            "name": "Matheus Ferreira",
-            "oportunidades": 10,
-            "color": "var(--gold)",
-            "photo": "https://avatars.slack-edge.com/2026-09-24/12142448331717_5490170fdad1ee55fb52_512.jpg",
-            "metricLabel": "oportunidades"
-          },
-          {
-            "name": "Joana Lopes",
-            "oportunidades": 4.5,
-            "color": "var(--mint)",
-            "photo": "https://avatars.slack-edge.com/2026-10-05/12228536116099_d2e04b5d768706e2b716_512.png",
-            "metricLabel": "oportunidades"
-          },
-          {
-            "name": "Raquel Figueiredo",
-            "oportunidades": 4,
-            "color": "var(--sky)",
-            "photo": "https://avatars.slack-edge.com/2026-10-19/12356372071074_83a3c7a3ccea2d501249_512.jpg",
-            "metricLabel": "oportunidades"
-          }
-        ]
+        "sellers": []
       },
       {
         "name": "Parcerias · Onboarding",
-        "sellers": [
-          {
-            "name": "Julia Porto",
-            "oportunidades": 6.5,
-            "color": "var(--gold)",
-            "photo": "https://avatars.slack-edge.com/2026-07-27/11681187214774_4d65265aedf197015d18_512.png",
-            "metricLabel": "oportunidades"
-          },
-          {
-            "name": "Amanda Pczbiowski",
-            "oportunidades": 5,
-            "color": "var(--mint)",
-            "photo": "https://avatars.slack-edge.com/2026-07-27/11667432337943_1d36f0d0eb8c7a0aeda4_original.png",
-            "metricLabel": "oportunidades"
-          }
-        ],
+        "sellers": [],
         "selo": "Meta batida",
         "seloAte": "2026-11-30"
       },
       {
         "name": "Retargeting",
-        "sellers": [
-          {
-            "name": "Juliane Gadi",
-            "oportunidades": 9,
-            "color": "var(--gold)",
-            "photo": "https://avatars.slack-edge.com/2026-10-19/12355347063828_c2aacb6b862e76d3265f_512.png",
-            "metricLabel": "oportunidades"
-          },
-          {
-            "name": "Amanda Pczbiowski",
-            "oportunidades": 1,
-            "color": "var(--mint)",
-            "photo": "https://avatars.slack-edge.com/2026-07-27/11667432337943_1d36f0d0eb8c7a0aeda4_original.png",
-            "metricLabel": "oportunidades"
-          }
-        ],
+        "sellers": [],
         "selo": "Meta batida",
         "seloAte": "2026-11-30",
         "empilhar": true
@@ -344,20 +285,6 @@
               }
             ]
           }
-        ],
-        "metrics": [
-          {
-            "value": "R$ 27.913.816",
-            "label": "Volume total"
-          },
-          {
-            "value": "24",
-            "label": "Clientes"
-          },
-          {
-            "value": "119",
-            "label": "Transações"
-          }
         ]
       },
       {
@@ -371,12 +298,12 @@
         ],
         "metrics": [
           {
-            "value": "23",
+            "value": "0",
             "label": "Containers embarcados"
           },
           {
-            "value": "1",
-            "label": "Cliente novo"
+            "value": "0",
+            "label": "Clientes novos"
           }
         ],
         "empilhar": true
@@ -388,29 +315,14 @@
     "duration": 18000,
     "eyebrow": "Parceiros",
     "showMonth": true,
-    "reservas": 182,
-    "parceirosReservaram": 52,
-    "oportunidades": 32,
+    "reservas": 0,
+    "parceirosReservaram": 0,
+    "oportunidades": 0,
     "rankings": [
       {
         "titulo": "Reservas no mês",
         "tipo": "reservas",
-        "lista": [
-          {
-            "name": "Tricapital",
-            "reservas": 32,
-            "logo": "logos/tricapital.png"
-          },
-          {
-            "name": "XP Investimentos",
-            "reservas": 30,
-            "logo": "logos/xp.png"
-          },
-          {
-            "name": "Fernando Da Silva Pacheco",
-            "reservas": 12
-          }
-        ]
+        "lista": []
       },
       {
         "titulo": "Reservas em 2026",
@@ -418,7 +330,7 @@
         "lista": [
           {
             "name": "XP Investimentos",
-            "reservas": 131,
+            "reservas": 132,
             "logo": "logos/xp.png"
           },
           {
@@ -436,20 +348,7 @@
       {
         "titulo": "Ativações no mês",
         "tipo": "ativacoes",
-        "lista": [
-          {
-            "name": "Target Business Solutions",
-            "ativacoes": 1,
-            "volume": 400004,
-            "logo": "logos/target.png"
-          },
-          {
-            "name": "Valor Capital",
-            "ativacoes": 1,
-            "volume": 286817,
-            "logo": "logos/valor-capital.png"
-          }
-        ]
+        "lista": []
       },
       {
         "titulo": "Ativações em 2026",
@@ -1416,8 +1315,8 @@
       },
       {
         "tag": "credito",
-        "title": "Crédito aprovado chega a R$ 43,8M no mês",
-        "text": "Soma do limite de crédito aprovado em 22 créditos no mês."
+        "title": "Crédito aprovado no mês: em apuração",
+        "text": "Soma do limite de crédito aprovado no mês."
       },
       {
         "tag": "evento",
