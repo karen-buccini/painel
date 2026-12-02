@@ -1512,10 +1512,10 @@
     "sub": "Tecnologia que escala e gera novos produtos.",
     "krs": [
       {
-        "atual": 19,
+        "atual": 20,
         "meta": 45,
         "un": "%",
-        "em": "25/11",
+        "em": "01/12",
         "b": "dos clientes ativos",
         "t": "usando o Agent",
         "fonte": "manual"
@@ -1524,16 +1524,16 @@
         "atual": 84.4,
         "meta": 100,
         "un": "%",
-        "em": "25/11",
+        "em": "01/12",
         "b": "de acurácia",
         "t": "na validação dos kits de garantia",
         "fonte": "manual"
       },
       {
-        "atual": 20,
+        "atual": 40,
         "meta": 100,
         "un": "%",
-        "em": "25/11",
+        "em": "01/12",
         "b": "do novo instrumento",
         "t": "de garantia entregue",
         "fonte": "manual"
