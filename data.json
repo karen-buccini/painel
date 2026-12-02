@@ -315,14 +315,24 @@
     "duration": 18000,
     "eyebrow": "Parceiros",
     "showMonth": true,
-    "reservas": 0,
-    "parceirosReservaram": 0,
+    "reservas": 2,
+    "parceirosReservaram": 2,
     "oportunidades": 0,
     "rankings": [
       {
         "titulo": "Reservas no mês",
         "tipo": "reservas",
-        "lista": []
+        "lista": [
+          {
+            "name": "Capital Trade",
+            "reservas": 1
+          },
+          {
+            "name": "Cordier Investimentos",
+            "reservas": 1,
+            "logo": "logos/cordier.png"
+          }
+        ]
       },
       {
         "titulo": "Reservas em 2026",
@@ -335,7 +345,7 @@
           },
           {
             "name": "Cordier Investimentos",
-            "reservas": 112,
+            "reservas": 113,
             "logo": "logos/cordier.png"
           },
           {
@@ -1315,8 +1325,8 @@
       },
       {
         "tag": "credito",
-        "title": "Crédito aprovado no mês: em apuração",
-        "text": "Soma do limite de crédito aprovado no mês."
+        "title": "Crédito aprovado chega a R$ 1,0M no mês",
+        "text": "Soma do limite de crédito aprovado em 1 crédito no mês."
       },
       {
         "tag": "evento",
