@@ -38,25 +38,6 @@
     "visivelAte": "2026-12-03"
   },
   {
-    "type": "celebration",
-    "duration": 16000,
-    "eyebrow": "Novo cliente ativado",
-    "client": "Veel Trade (Grupo Cecil)",
-    "pessoas": [
-      {
-        "name": "Fernando Velloso",
-        "photo": "https://avatars.slack-edge.com/2026-08-28/11929341580899_ad448f83f67214a68488_512.jpg"
-      },
-      {
-        "name": "Caio Gelfi",
-        "photo": "https://avatars.slack-edge.com/2024-03-15/6807855125090_ada0fc6e0c989953f4a2_512.jpg"
-      }
-    ],
-    "valorAtivado": 3273273,
-    "limiteAprovado": 5000000,
-    "visivelAte": "2026-12-01"
-  },
-  {
     "type": "goal",
     "duration": 20000,
     "eyebrow": "Progresso da meta",
@@ -210,7 +191,7 @@
     "showMonth": true,
     "subtitle": "Proposta em aprovação · Abertura de conta · Aguardando ativação",
     "quenteTotal": 5500000,
-    "mornoTotal": 18075000,
+    "mornoTotal": 23075000,
     "top3": [
       {
         "name": "Dsplastic Indústria e Comércio de Embalagens",
@@ -315,8 +296,8 @@
     "duration": 18000,
     "eyebrow": "Parceiros",
     "showMonth": true,
-    "reservas": 2,
-    "parceirosReservaram": 2,
+    "reservas": 13,
+    "parceirosReservaram": 5,
     "oportunidades": 0,
     "rankings": [
       {
@@ -324,12 +305,16 @@
         "tipo": "reservas",
         "lista": [
           {
-            "name": "Capital Trade",
-            "reservas": 1
+            "name": "Continental Corporation",
+            "reservas": 4
+          },
+          {
+            "name": "Fidem Bank",
+            "reservas": 4
           },
           {
             "name": "Cordier Investimentos",
-            "reservas": 1,
+            "reservas": 2,
             "logo": "logos/cordier.png"
           }
         ]
@@ -345,7 +330,7 @@
           },
           {
             "name": "Cordier Investimentos",
-            "reservas": 113,
+            "reservas": 114,
             "logo": "logos/cordier.png"
           },
           {
@@ -1325,8 +1310,8 @@
       },
       {
         "tag": "credito",
-        "title": "Crédito aprovado chega a R$ 1,0M no mês",
-        "text": "Soma do limite de crédito aprovado em 1 crédito no mês."
+        "title": "Crédito aprovado chega a R$ 6,8M no mês",
+        "text": "Soma do limite de crédito aprovado em 3 créditos no mês."
       },
       {
         "tag": "evento",
