@@ -306,11 +306,13 @@
         "lista": [
           {
             "name": "Continental Corporation",
-            "reservas": 4
+            "reservas": 4,
+            "logo": "logos/continental.png"
           },
           {
             "name": "Fidem Bank",
-            "reservas": 4
+            "reservas": 4,
+            "logo": "logos/fidem-bank.png"
           },
           {
             "name": "Cordier Investimentos",
