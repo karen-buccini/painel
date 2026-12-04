@@ -170,29 +170,31 @@ let cacheOwners = null;
 async function owners() {
   if (cacheOwners) return cacheOwners;
   const mapa = {};
-  // Também os proprietários desativados (archived=true): negócio de quem saiu
-  // do HubSpot aparecia na TV como "Owner 799664317" (Gal Silva, 04/12/2026).
-  // Os ativos vêm primeiro e não são sobrescritos.
-  for (const archived of ['false', 'true']) {
-    let after;
-    do {
-      const qs = new URLSearchParams({ limit: '100', archived });
-      if (after) qs.set('after', after);
-      const res = await fetch(`${BASE}/crm/v3/owners?${qs}`, {
-        headers: { Authorization: `Bearer ${TOKEN}` },
-      });
-      if (!res.ok) break;
-      const pagina = await res.json();
-      for (const o of pagina.results) {
-        if (mapa[o.id]) continue;
-        mapa[o.id] = [o.firstName, o.lastName].filter(Boolean).join(' ').trim() || o.email;
-      }
-      after = pagina.paging && pagina.paging.next && pagina.paging.next.after;
-    } while (after);
-  }
+  // Só proprietários ativos. Quem foi desativado no HubSpot sai dos rankings
+  // (decisão de 04/12/2026; antes aparecia como "Owner 799664317").
+  let after;
+  do {
+    const qs = new URLSearchParams({ limit: '100' });
+    if (after) qs.set('after', after);
+    const res = await fetch(`${BASE}/crm/v3/owners?${qs}`, {
+      headers: { Authorization: `Bearer ${TOKEN}` },
+    });
+    if (!res.ok) break;
+    const pagina = await res.json();
+    for (const o of pagina.results) {
+      mapa[o.id] = [o.firstName, o.lastName].filter(Boolean).join(' ').trim() || o.email;
+    }
+    after = pagina.paging && pagina.paging.next && pagina.paging.next.after;
+  } while (after);
   cacheOwners = mapa;
   return mapa;
 }
+
+/**
+ * Proprietário ativo no HubSpot? Os desativados ficam fora dos rankings.
+ * Se a lista de proprietários veio vazia (consulta falhou), ninguém é cortado.
+ */
+const ativo = (nomes, id) => !Object.keys(nomes).length || id in nomes;
 
 const num = (v) => (v ? Number(v) || 0 : 0);
 
@@ -259,6 +261,7 @@ async function ativacoes() {
       .sort((a, b) => num(b.properties.volume_ativado) - num(a.properties.volume_ativado))
       .map((d) => nomeDeCliente(d.properties.dealname)),
     closers: Object.entries(porCloser)
+      .filter(([id]) => ativo(nomes, id))
       .map(([id, v]) => ({ name: nomes[id] || `Owner ${id}`, value: v.valor, deals: v.negocios }))
       .sort((a, b) => b.value - a.value),
   };
@@ -365,6 +368,7 @@ async function forecastingFarmer() {
   }
 
   const lista = (op) => Object.entries(porOperacao[op] || {})
+    .filter(([id]) => ativo(nomes, id))
     .map(([id, v]) => ({ name: nomes[id] || `Owner ${id}`, value: v }))
     .filter((f) => f.value > 0)
     .sort((a, b) => b.value - a.value);
@@ -408,6 +412,7 @@ async function parceriasFarming() {
   }
 
   return Object.entries(porPessoa)
+    .filter(([id]) => ativo(nomes, id))
     .map(([id, v]) => ({ name: nomes[id] || `Owner ${id}`, oportunidades: Number(v.toFixed(1)) }))
     .sort((a, b) => b.oportunidades - a.oportunidades);
 }
@@ -451,6 +456,7 @@ async function retargeting() {
   }
 
   return Object.entries(porPessoa)
+    .filter(([id]) => ativo(nomes, id))
     .map(([id, v]) => ({ name: nomes[id] || `Owner ${id}`, oportunidades: v }))
     .sort((a, b) => b.oportunidades - a.oportunidades);
 }
