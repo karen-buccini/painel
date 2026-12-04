@@ -43,9 +43,11 @@
     "eyebrow": "Progresso da meta",
     "showMonth": true,
     "metaValor": 11000000,
-    "atual": 0,
-    "clientesAtivados": 0,
-    "clientesLista": [],
+    "atual": 2869227.78,
+    "clientesAtivados": 1,
+    "clientesLista": [
+      "Pneu Forte"
+    ],
     "periodo": "2026-12"
   },
   {
@@ -191,7 +193,7 @@
     "showMonth": true,
     "subtitle": "Proposta em aprovação · Abertura de conta · Aguardando ativação",
     "quenteTotal": 9300000,
-    "mornoTotal": 24575000,
+    "mornoTotal": 20575000,
     "top3": [
       {
         "name": "Dsplastic Indústria e Comércio de Embalagens",
@@ -222,7 +224,15 @@
     "divisions": [
       {
         "name": "Closing",
-        "sellers": []
+        "sellers": [
+          {
+            "name": "Kaio Oliveira",
+            "value": 2869227.78,
+            "deals": 1,
+            "color": "var(--gold)",
+            "photo": "https://avatars.slack-edge.com/2024-10-22/7905267593719_af4e22e63399aa29662c_512.jpg"
+          }
+        ]
       }
     ]
   },
@@ -312,7 +322,7 @@
     "duration": 18000,
     "eyebrow": "Parceiros",
     "showMonth": true,
-    "reservas": 16,
+    "reservas": 17,
     "parceirosReservaram": 8,
     "oportunidades": 2,
     "rankings": [
@@ -331,9 +341,8 @@
             "logo": "logos/fidem-bank.png"
           },
           {
-            "name": "Cordier Investimentos",
-            "reservas": 2,
-            "logo": "logos/cordier.png"
+            "name": "Itaú Unibanco",
+            "reservas": 3
           }
         ]
       },
@@ -361,7 +370,14 @@
       {
         "titulo": "Ativações no mês",
         "tipo": "ativacoes",
-        "lista": []
+        "lista": [
+          {
+            "name": "EQI",
+            "ativacoes": 1,
+            "volume": 2869227.78,
+            "logo": "logos/eqi.png"
+          }
+        ]
       },
       {
         "titulo": "Ativações em 2026",
