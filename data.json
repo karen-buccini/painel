@@ -192,8 +192,8 @@
     "eyebrow": "Forecasting closing",
     "showMonth": true,
     "subtitle": "Proposta em aprovação · Abertura de conta · Aguardando ativação",
-    "quenteTotal": 9300000,
-    "mornoTotal": 20575000,
+    "quenteTotal": 5500000,
+    "mornoTotal": 23575000,
     "top3": [
       {
         "name": "Dsplastic Indústria e Comércio de Embalagens",
@@ -202,15 +202,15 @@
         "owner": "Cecília Moreira"
       },
       {
-        "name": "Grupo Onmnia",
-        "value": 3800000,
-        "temp": "quente",
-        "owner": "Jarbas Vinícius"
-      },
-      {
         "name": "Lifemed Industrial de Equipamentos e Artigos Médicos e Hospitalares",
         "value": 500000,
         "temp": "quente",
+        "owner": "Cecília Moreira"
+      },
+      {
+        "name": "Green Place",
+        "value": 5000000,
+        "temp": "morno",
         "owner": "Cecília Moreira"
       }
     ]
@@ -269,6 +269,12 @@
             "color": "var(--gold)",
             "photo": "https://avatars.slack-edge.com/2026-10-19/12355347063828_c2aacb6b862e76d3265f_512.png",
             "metricLabel": "oportunidades"
+          },
+          {
+            "name": "Owner 799664317",
+            "oportunidades": 1,
+            "color": "var(--mint)",
+            "metricLabel": "oportunidades"
           }
         ],
         "selo": "Meta batida",
@@ -291,6 +297,20 @@
                 "photo": "fotos/luis-oliveira.jpg"
               }
             ]
+          }
+        ],
+        "metrics": [
+          {
+            "value": "R$ 321.100",
+            "label": "Volume total"
+          },
+          {
+            "value": "1",
+            "label": "Clientes"
+          },
+          {
+            "value": "1",
+            "label": "Transações"
           }
         ]
       },
