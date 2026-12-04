@@ -3,6 +3,25 @@
     "type": "celebration",
     "duration": 16000,
     "eyebrow": "Novo cliente ativado",
+    "client": "Pneu Forte",
+    "pessoas": [
+      {
+        "name": "Kaio Oliveira",
+        "photo": "https://avatars.slack-edge.com/2024-10-22/7905267593719_af4e22e63399aa29662c_512.jpg"
+      },
+      {
+        "name": "Raquel Figueiredo",
+        "photo": "https://avatars.slack-edge.com/2026-10-19/12356372071074_83a3c7a3ccea2d501249_512.jpg"
+      }
+    ],
+    "valorAtivado": 2869227.78,
+    "limiteAprovado": 4000000,
+    "visivelAte": "2026-12-11"
+  },
+  {
+    "type": "celebration",
+    "duration": 16000,
+    "eyebrow": "Novo cliente ativado",
     "client": "Vergus Export Import",
     "pessoas": [
       {
