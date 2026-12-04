@@ -190,8 +190,8 @@
     "eyebrow": "Forecasting closing",
     "showMonth": true,
     "subtitle": "Proposta em aprovação · Abertura de conta · Aguardando ativação",
-    "quenteTotal": 5500000,
-    "mornoTotal": 23075000,
+    "quenteTotal": 9300000,
+    "mornoTotal": 24575000,
     "top3": [
       {
         "name": "Dsplastic Indústria e Comércio de Embalagens",
@@ -200,15 +200,15 @@
         "owner": "Cecília Moreira"
       },
       {
+        "name": "Grupo Onmnia",
+        "value": 3800000,
+        "temp": "quente",
+        "owner": "Jarbas Vinícius"
+      },
+      {
         "name": "Lifemed Industrial de Equipamentos e Artigos Médicos e Hospitalares",
         "value": 500000,
         "temp": "quente",
-        "owner": "Cecília Moreira"
-      },
-      {
-        "name": "Green Place",
-        "value": 5000000,
-        "temp": "morno",
         "owner": "Cecília Moreira"
       }
     ]
@@ -234,7 +234,15 @@
     "divisions": [
       {
         "name": "Parcerias · Farming",
-        "sellers": []
+        "sellers": [
+          {
+            "name": "Matheus Ferreira",
+            "oportunidades": 2,
+            "color": "var(--gold)",
+            "photo": "https://avatars.slack-edge.com/2026-09-24/12142448331717_5490170fdad1ee55fb52_512.jpg",
+            "metricLabel": "oportunidades"
+          }
+        ]
       },
       {
         "name": "Parcerias · Onboarding",
@@ -296,9 +304,9 @@
     "duration": 18000,
     "eyebrow": "Parceiros",
     "showMonth": true,
-    "reservas": 13,
-    "parceirosReservaram": 5,
-    "oportunidades": 0,
+    "reservas": 15,
+    "parceirosReservaram": 7,
+    "oportunidades": 2,
     "rankings": [
       {
         "titulo": "Reservas no mês",
@@ -1312,8 +1320,8 @@
       },
       {
         "tag": "credito",
-        "title": "Crédito aprovado chega a R$ 6,8M no mês",
-        "text": "Soma do limite de crédito aprovado em 3 créditos no mês."
+        "title": "Crédito aprovado chega a R$ 11,3M no mês",
+        "text": "Soma do limite de crédito aprovado em 5 créditos no mês."
       },
       {
         "tag": "evento",
