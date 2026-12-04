@@ -1438,7 +1438,8 @@ function okrSelo(k){
   // Data no futuro só acontece na virada do ano (ex.: 28/12 visto em janeiro).
   let dt = Date.UTC(ano, m-1, d);
   if(dt > t) dt = Date.UTC(ano-1, m-1, d);
-  const velho = Math.round((t - dt) / 864e5) >= 7;
+  // encerrado:true = número final (ex.: KR 4.4, eventos do ano encerrados): selo nunca fica amarelo (Karen, 04/12).
+  const velho = !k.encerrado && Math.round((t - dt) / 864e5) >= 7;
   return `<span class="okr-atz${velho?' okr-velho':''}"><i></i>${k.em}</span>`;
 }
 function okrLinha(k){
