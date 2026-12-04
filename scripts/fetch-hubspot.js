@@ -170,20 +170,26 @@ let cacheOwners = null;
 async function owners() {
   if (cacheOwners) return cacheOwners;
   const mapa = {};
-  let after;
-  do {
-    const qs = new URLSearchParams({ limit: '100' });
-    if (after) qs.set('after', after);
-    const res = await fetch(`${BASE}/crm/v3/owners?${qs}`, {
-      headers: { Authorization: `Bearer ${TOKEN}` },
-    });
-    if (!res.ok) break;
-    const pagina = await res.json();
-    for (const o of pagina.results) {
-      mapa[o.id] = [o.firstName, o.lastName].filter(Boolean).join(' ').trim() || o.email;
-    }
-    after = pagina.paging && pagina.paging.next && pagina.paging.next.after;
-  } while (after);
+  // Também os proprietários desativados (archived=true): negócio de quem saiu
+  // do HubSpot aparecia na TV como "Owner 799664317" (Gal Silva, 04/12/2026).
+  // Os ativos vêm primeiro e não são sobrescritos.
+  for (const archived of ['false', 'true']) {
+    let after;
+    do {
+      const qs = new URLSearchParams({ limit: '100', archived });
+      if (after) qs.set('after', after);
+      const res = await fetch(`${BASE}/crm/v3/owners?${qs}`, {
+        headers: { Authorization: `Bearer ${TOKEN}` },
+      });
+      if (!res.ok) break;
+      const pagina = await res.json();
+      for (const o of pagina.results) {
+        if (mapa[o.id]) continue;
+        mapa[o.id] = [o.firstName, o.lastName].filter(Boolean).join(' ').trim() || o.email;
+      }
+      after = pagina.paging && pagina.paging.next && pagina.paging.next.after;
+    } while (after);
+  }
   cacheOwners = mapa;
   return mapa;
 }
