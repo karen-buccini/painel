@@ -54,14 +54,10 @@
     "type": "wallet",
     "duration": 20000,
     "eyebrow": "Evolução da carteira · Últimos 30 dias",
-    "source": "Fonte: CR2 · série diária de 03/11 a 03/12",
-    "current": 264550000,
-    "pctChange": 3.72,
+    "source": "Fonte: CR2 · série diária de 04/11 a 04/12",
+    "current": 264930000,
+    "pctChange": 4.15,
     "series": [
-      {
-        "t": "03/11",
-        "v": 255070000
-      },
       {
         "t": "04/11",
         "v": 254370000
@@ -181,6 +177,10 @@
       {
         "t": "03/12",
         "v": 264550000
+      },
+      {
+        "t": "04/12",
+        "v": 264930000
       }
     ],
     "metaCarteira": 324000000,
