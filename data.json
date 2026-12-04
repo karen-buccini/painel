@@ -1643,6 +1643,7 @@
         "meta": 5,
         "nota": "6 de 6 eventos",
         "em": "04/12",
+        "encerrado": true,
         "b": "eventos",
         "t": "com presença acima de 60%",
         "fonte": "manual"
