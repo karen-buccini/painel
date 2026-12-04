@@ -271,9 +271,10 @@
             "metricLabel": "oportunidades"
           },
           {
-            "name": "Owner 799664317",
+            "name": "Gal Silva",
             "oportunidades": 1,
             "color": "var(--mint)",
+            "photo": "https://avatars.slack-edge.com/2026-07-28/11697637910849_01bfbadc9b3b85d6a7ed_512.jpg",
             "metricLabel": "oportunidades"
           }
         ],
