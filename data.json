@@ -252,7 +252,15 @@
       },
       {
         "name": "Retargeting",
-        "sellers": [],
+        "sellers": [
+          {
+            "name": "Juliane Gadi",
+            "oportunidades": 1,
+            "color": "var(--gold)",
+            "photo": "https://avatars.slack-edge.com/2026-10-19/12355347063828_c2aacb6b862e76d3265f_512.png",
+            "metricLabel": "oportunidades"
+          }
+        ],
         "selo": "Meta batida",
         "seloAte": "2026-11-30",
         "empilhar": true
@@ -304,8 +312,8 @@
     "duration": 18000,
     "eyebrow": "Parceiros",
     "showMonth": true,
-    "reservas": 15,
-    "parceirosReservaram": 7,
+    "reservas": 16,
+    "parceirosReservaram": 8,
     "oportunidades": 2,
     "rankings": [
       {
@@ -1320,8 +1328,8 @@
       },
       {
         "tag": "credito",
-        "title": "Crédito aprovado chega a R$ 11,3M no mês",
-        "text": "Soma do limite de crédito aprovado em 5 créditos no mês."
+        "title": "Crédito aprovado chega a R$ 11,5M no mês",
+        "text": "Soma do limite de crédito aprovado em 6 créditos no mês."
       },
       {
         "tag": "evento",
