@@ -342,7 +342,8 @@
           },
           {
             "name": "Itaú Unibanco",
-            "reservas": 3
+            "reservas": 3,
+            "logo": "logos/itau.png"
           }
         ]
       },
