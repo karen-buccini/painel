@@ -776,18 +776,6 @@
         "photo": "https://avatars.slack-edge.com/2026-08-03/11768367877520_f847761676c295644be7_original.png"
       },
       {
-        "name": "Jennifer Kauffman",
-        "date": "09/12",
-        "color": "var(--sky)",
-        "photo": "https://avatars.slack-edge.com/2026-07-27/11685769826914_db248d6760f88ec0791f_original.jpg"
-      },
-      {
-        "name": "Murilo Stiaque",
-        "date": "09/12",
-        "color": "var(--mint)",
-        "photo": "https://avatars.slack-edge.com/2024-11-25/8081091985026_59a4963248013158ad8a_512.png"
-      },
-      {
         "name": "Mayara Nobre",
         "date": "14/12",
         "color": "var(--gold)",
@@ -798,12 +786,6 @@
         "date": "18/12",
         "color": "var(--coral)",
         "photo": "https://avatars.slack-edge.com/2026-09-24/12145762659105_94aacecced458d6d4be4_original.jpg"
-      },
-      {
-        "name": "Karol Medeiros",
-        "date": "20/12",
-        "color": "#9B8CFF",
-        "photo": "https://avatars.slack-edge.com/2026-08-10/11782469681491_dd1d3e803461d35deed2_original.jpg"
       },
       {
         "name": "Luis Oliveira",
@@ -840,14 +822,6 @@
         "inicio": "08/01/2024",
         "color": "var(--mint)",
         "photo": "https://avatars.slack-edge.com/2024-05-14/7102496787831_dd29e45aedf5560a210c_original.png"
-      },
-      {
-        "name": "Karol Medeiros",
-        "years": 2,
-        "date": "08/01",
-        "inicio": "08/01/2024",
-        "color": "var(--gold)",
-        "photo": "https://avatars.slack-edge.com/2026-08-10/11782469681491_dd1d3e803461d35deed2_original.jpg"
       },
       {
         "name": "Carmen Gozza",
@@ -992,14 +966,6 @@
         "inicio": "01/04/2025",
         "color": "var(--sky)",
         "photo": "https://avatars.slack-edge.com/2026-02-11/10494910518916_be8058d921860a529994_original.png"
-      },
-      {
-        "name": "Jennifer Kauffman",
-        "years": 1,
-        "date": "01/04",
-        "inicio": "01/04/2025",
-        "color": "var(--mint)",
-        "photo": "https://avatars.slack-edge.com/2026-07-27/11685769826914_db248d6760f88ec0791f_original.jpg"
       },
       {
         "name": "Nicolas Magalhães",
@@ -1200,14 +1166,6 @@
         "inicio": "14/09/2026",
         "color": "var(--gold)",
         "photo": "https://avatars.slack-edge.com/2026-09-14/12061519280530_9c39dcc45d46e52e9656_512.jpg"
-      },
-      {
-        "name": "Murilo Stiaque",
-        "years": 2,
-        "date": "30/09",
-        "inicio": "30/09/2024",
-        "color": "var(--coral)",
-        "photo": "https://avatars.slack-edge.com/2024-11-25/8081091985026_59a4963248013158ad8a_512.png"
       },
       {
         "name": "Renan Zucheratto",
