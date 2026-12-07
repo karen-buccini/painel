@@ -1481,7 +1481,7 @@
         "fonte": "manual"
       },
       {
-        "atual": 6.5,
+        "atual": 7.2,
         "meta": 7,
         "pre": "+",
         "un": " p.p.",
@@ -1489,9 +1489,9 @@
         "taxa": true,
         "faltaUn": " p.p.",
         "base": 68,
-        "nivel": 74.5,
-        "nota": "68% → 74,5%",
-        "em": "30/11",
+        "nivel": 75.2,
+        "nota": "68% → 75,2%",
+        "em": "07/12",
         "b": "de crescimento",
         "t": "no limite de crédito em uso",
         "fonte": "cr2"
