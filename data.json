@@ -265,7 +265,7 @@
         "sellers": [
           {
             "name": "Juliane Gadi",
-            "oportunidades": 1,
+            "oportunidades": 2,
             "color": "var(--gold)",
             "photo": "https://avatars.slack-edge.com/2026-10-19/12355347063828_c2aacb6b862e76d3265f_512.png",
             "metricLabel": "oportunidades"
@@ -336,8 +336,8 @@
     "duration": 18000,
     "eyebrow": "Parceiros",
     "showMonth": true,
-    "reservas": 17,
-    "parceirosReservaram": 8,
+    "reservas": 19,
+    "parceirosReservaram": 10,
     "oportunidades": 2,
     "rankings": [
       {
