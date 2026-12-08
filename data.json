@@ -1381,15 +1381,15 @@
       {
         "atual": 30,
         "meta": 22,
-        "em": "07/12",
+        "em": "08/12",
         "b": "Parceiros",
         "t": "gerando oportunidades",
         "fonte": "auto"
       },
       {
-        "atual": 3,
+        "atual": 4,
         "meta": 5,
-        "em": "07/12",
+        "em": "08/12",
         "b": "Tradings",
         "t": "gerando oportunidades",
         "fonte": "auto"
@@ -1397,7 +1397,7 @@
       {
         "atual": 15,
         "meta": 20,
-        "em": "07/12",
+        "em": "08/12",
         "b": "Oportunidades",
         "t": "via retargeting",
         "fonte": "auto"
@@ -1405,7 +1405,7 @@
       {
         "atual": 11,
         "meta": 30,
-        "em": "07/12",
+        "em": "08/12",
         "b": "Clientes",
         "t": "ativados no trimestre",
         "fonte": "auto"
@@ -1413,7 +1413,7 @@
       {
         "atual": 3,
         "meta": 6,
-        "em": "07/12",
+        "em": "08/12",
         "b": "Ativações",
         "t": "acima de R$ 2,5M",
         "fonte": "auto"
@@ -1469,7 +1469,7 @@
         "meta": 50,
         "un": "%",
         "nota": "2 de 10 empresas",
-        "em": "07/12",
+        "em": "08/12",
         "b": "das renegociações",
         "t": "com cross-sell ou nova taxa",
         "fonte": "hubspot"
