@@ -193,7 +193,7 @@
     "showMonth": true,
     "subtitle": "Proposta em aprovação · Abertura de conta · Aguardando ativação",
     "quenteTotal": 5500000,
-    "mornoTotal": 23575000,
+    "mornoTotal": 16675000,
     "top3": [
       {
         "name": "Dsplastic Indústria e Comércio de Embalagens",
@@ -336,14 +336,18 @@
     "duration": 18000,
     "eyebrow": "Parceiros",
     "showMonth": true,
-    "reservas": 19,
+    "reservas": 29,
     "parceirosReservaram": 10,
-    "oportunidades": 2,
+    "oportunidades": 3,
     "rankings": [
       {
         "titulo": "Reservas no mês",
         "tipo": "reservas",
         "lista": [
+          {
+            "name": "Tax Group",
+            "reservas": 11
+          },
           {
             "name": "Continental Corporation",
             "reservas": 4,
@@ -353,11 +357,6 @@
             "name": "Fidem Bank",
             "reservas": 4,
             "logo": "logos/fidem-bank.png"
-          },
-          {
-            "name": "Itaú Unibanco",
-            "reservas": 3,
-            "logo": "logos/itau.png"
           }
         ]
       },
