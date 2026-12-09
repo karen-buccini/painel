@@ -1492,28 +1492,28 @@
     "sub": "Tecnologia que escala e gera novos produtos.",
     "krs": [
       {
-        "atual": 20,
+        "atual": 21,
         "meta": 45,
         "un": "%",
-        "em": "01/12",
+        "em": "09/12",
         "b": "dos clientes ativos",
         "t": "usando o Agent",
         "fonte": "manual"
       },
       {
-        "atual": 84.4,
+        "atual": 85,
         "meta": 100,
         "un": "%",
-        "em": "01/12",
+        "em": "09/12",
         "b": "de acurácia",
         "t": "na validação dos kits de garantia",
         "fonte": "manual"
       },
       {
-        "atual": 40,
+        "atual": 50,
         "meta": 100,
         "un": "%",
-        "em": "01/12",
+        "em": "09/12",
         "b": "do novo instrumento",
         "t": "de garantia entregue",
         "fonte": "manual"
