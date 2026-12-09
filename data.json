@@ -308,8 +308,8 @@
         ],
         "metrics": [
           {
-            "value": "0",
-            "label": "Containers embarcados"
+            "value": "1",
+            "label": "Container embarcado"
           },
           {
             "value": "0",
@@ -325,8 +325,8 @@
     "duration": 18000,
     "eyebrow": "Parceiros",
     "showMonth": true,
-    "reservas": 30,
-    "parceirosReservaram": 11,
+    "reservas": 36,
+    "parceirosReservaram": 17,
     "oportunidades": 4,
     "rankings": [
       {
@@ -355,7 +355,7 @@
         "lista": [
           {
             "name": "XP Investimentos",
-            "reservas": 132,
+            "reservas": 133,
             "logo": "logos/xp.png"
           },
           {
@@ -1305,8 +1305,8 @@
       },
       {
         "tag": "credito",
-        "title": "Crédito aprovado chega a R$ 21,7M no mês",
-        "text": "Soma do limite de crédito aprovado em 8 créditos no mês."
+        "title": "Crédito aprovado chega a R$ 22,7M no mês",
+        "text": "Soma do limite de crédito aprovado em 9 créditos no mês."
       },
       {
         "tag": "evento",
