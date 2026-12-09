@@ -19,25 +19,6 @@
     "visivelAte": "2026-12-11"
   },
   {
-    "type": "celebration",
-    "duration": 16000,
-    "eyebrow": "Novo cliente ativado",
-    "client": "Vergus Export Import",
-    "pessoas": [
-      {
-        "name": "Josemir Sousa",
-        "photo": "https://avatars.slack-edge.com/2026-09-14/12061519280530_9c39dcc45d46e52e9656_512.jpg"
-      },
-      {
-        "name": "Joana Lopes",
-        "photo": "https://avatars.slack-edge.com/2026-10-05/12228536116099_d2e04b5d768706e2b716_512.png"
-      }
-    ],
-    "valorAtivado": 400004,
-    "limiteAprovado": 500000,
-    "visivelAte": "2026-12-07"
-  },
-  {
     "type": "goal",
     "duration": 20000,
     "eyebrow": "Progresso da meta",
@@ -256,7 +237,15 @@
       },
       {
         "name": "Parcerias · Onboarding",
-        "sellers": [],
+        "sellers": [
+          {
+            "name": "Amanda Pczbiowski",
+            "oportunidades": 1,
+            "color": "var(--coral)",
+            "photo": "https://avatars.slack-edge.com/2026-07-27/11667432337943_1d36f0d0eb8c7a0aeda4_original.png",
+            "metricLabel": "oportunidades"
+          }
+        ],
         "selo": "Meta batida",
         "seloAte": "2026-11-30"
       },
@@ -338,7 +327,7 @@
     "showMonth": true,
     "reservas": 30,
     "parceirosReservaram": 11,
-    "oportunidades": 3,
+    "oportunidades": 4,
     "rankings": [
       {
         "titulo": "Reservas no mês",
