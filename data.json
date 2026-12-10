@@ -1495,16 +1495,16 @@
         "atual": 21,
         "meta": 45,
         "un": "%",
-        "em": "09/12",
+        "em": "10/12",
         "b": "dos clientes ativos",
         "t": "usando o Agent",
         "fonte": "manual"
       },
       {
-        "atual": 85,
+        "atual": 87.9,
         "meta": 100,
         "un": "%",
-        "em": "09/12",
+        "em": "10/12",
         "b": "de acurácia",
         "t": "na validação dos kits de garantia",
         "fonte": "manual"
@@ -1513,7 +1513,7 @@
         "atual": 50,
         "meta": 100,
         "un": "%",
-        "em": "09/12",
+        "em": "10/12",
         "b": "do novo instrumento",
         "t": "de garantia entregue",
         "fonte": "manual"
