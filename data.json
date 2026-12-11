@@ -284,7 +284,7 @@
         ],
         "metrics": [
           {
-            "value": "R$ 321.100",
+            "value": "R$ 463.529",
             "label": "Volume total"
           },
           {
@@ -292,7 +292,7 @@
             "label": "Clientes"
           },
           {
-            "value": "1",
+            "value": "2",
             "label": "Transações"
           }
         ]
@@ -325,7 +325,7 @@
     "duration": 18000,
     "eyebrow": "Parceiros",
     "showMonth": true,
-    "reservas": 36,
+    "reservas": 39,
     "parceirosReservaram": 17,
     "oportunidades": 5,
     "rankings": [
@@ -338,14 +338,14 @@
             "reservas": 11
           },
           {
+            "name": "Itaú Unibanco",
+            "reservas": 5,
+            "logo": "logos/itau.png"
+          },
+          {
             "name": "Continental Corporation",
             "reservas": 4,
             "logo": "logos/continental.png"
-          },
-          {
-            "name": "Fidem Bank",
-            "reservas": 4,
-            "logo": "logos/fidem-bank.png"
           }
         ]
       },
@@ -355,7 +355,7 @@
         "lista": [
           {
             "name": "XP Investimentos",
-            "reservas": 133,
+            "reservas": 134,
             "logo": "logos/xp.png"
           },
           {
@@ -1305,8 +1305,8 @@
       },
       {
         "tag": "credito",
-        "title": "Crédito aprovado chega a R$ 22,7M no mês",
-        "text": "Soma do limite de crédito aprovado em 9 créditos no mês."
+        "title": "Crédito aprovado chega a R$ 25,7M no mês",
+        "text": "Soma do limite de crédito aprovado em 10 créditos no mês."
       },
       {
         "tag": "evento",
