@@ -174,7 +174,7 @@
     "showMonth": true,
     "subtitle": "Proposta em aprovação · Abertura de conta · Aguardando ativação",
     "quenteTotal": 5500000,
-    "mornoTotal": 16375000,
+    "mornoTotal": 17875000,
     "top3": [
       {
         "name": "Dsplastic Indústria e Comércio de Embalagens",
@@ -228,7 +228,7 @@
         "sellers": [
           {
             "name": "Matheus Ferreira",
-            "oportunidades": 3,
+            "oportunidades": 4,
             "color": "var(--gold)",
             "photo": "https://avatars.slack-edge.com/2026-09-24/12142448331717_5490170fdad1ee55fb52_512.jpg",
             "metricLabel": "oportunidades"
@@ -325,9 +325,9 @@
     "duration": 18000,
     "eyebrow": "Parceiros",
     "showMonth": true,
-    "reservas": 39,
-    "parceirosReservaram": 17,
-    "oportunidades": 5,
+    "reservas": 41,
+    "parceirosReservaram": 19,
+    "oportunidades": 7,
     "rankings": [
       {
         "titulo": "Reservas no mês",
@@ -1305,8 +1305,8 @@
       },
       {
         "tag": "credito",
-        "title": "Crédito aprovado chega a R$ 25,7M no mês",
-        "text": "Soma do limite de crédito aprovado em 10 créditos no mês."
+        "title": "Crédito aprovado chega a R$ 26,1M no mês",
+        "text": "Soma do limite de crédito aprovado em 11 créditos no mês."
       },
       {
         "tag": "evento",
