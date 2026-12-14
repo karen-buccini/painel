@@ -306,7 +306,7 @@
     "duration": 18000,
     "eyebrow": "Parceiros",
     "showMonth": true,
-    "reservas": 41,
+    "reservas": 44,
     "parceirosReservaram": 19,
     "oportunidades": 7,
     "rankings": [
@@ -336,7 +336,7 @@
         "lista": [
           {
             "name": "XP Investimentos",
-            "reservas": 134,
+            "reservas": 135,
             "logo": "logos/xp.png"
           },
           {
