@@ -1264,7 +1264,7 @@ function isSlideActive(s){
 //
 // IMPORTANTE: ao mexer no index.html, troque a data/número abaixo. É ela que
 // avisa às telas abertas que existe coisa nova.
-const VERSAO_PAINEL = /* versao-do-painel */ '2026-11-30-02';
+const VERSAO_PAINEL = /* versao-do-painel */ '2026-12-14-01';
 
 async function conferirVersaoDoPainel(){
   try{
@@ -2105,7 +2105,7 @@ function buildTicker(){
     `🔥 <b>${fmtBRL(slides.find(s=>s.type==='funnel').quenteTotal)}</b> em negócios quentes no pipeline de closing`,
     ...(cel ? [`🎉 <b>${cel.pessoas && cel.pessoas.length ? cel.pessoas.map(p=>p.name).join(' & ') : cel.who}</b> ativou <b>${cel.client}</b> — ${cel.valorAtivado != null ? fmtBRL(cel.valorAtivado) : cel.amount}`] : []),
     ...(bday ? [`🎂 <b>${bday.people.length}</b> aniversário${bday.people.length>1?'s':''} este mês`] : []),
-    ...(novatos.length ? [`👋 Boas-vindas, ${novatos.map(n=>`<b>${n.name}</b>`).join(' e ')}!`] : []),
+    ...(novatos.length ? [`👋 Boas-vindas, ${new Intl.ListFormat('pt-BR',{type:'conjunction'}).format(novatos.map(n=>`<b>${n.name}</b>`))}!`] : []),
     ...(curr && selicAtual(curr) ? [`🏦 Selic em <b>${selicAtual(curr).valor.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2})}%</b> ao ano`] : []),
     ...(usd ? [`💵 Dólar a <b>R$ ${usd.value.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2})}</b>`] : []),
     ...(wallet ? [`📈 Carteira em <b>${fmtBRL(Math.round(wallet.current))}</b>`] : []),

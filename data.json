@@ -1,5 +1,62 @@
 [
   {
+    "type": "newhire",
+    "duration": 16000,
+    "eyebrow": "Novo talento no time",
+    "name": "Enrico Hayashi",
+    "role": "Summer Intern | Crédito",
+    "fatos": [
+      {
+        "rotulo": "Curiosidade:",
+        "texto": "pode ser que eu tenha uma banda rs"
+      },
+      {
+        "rotulo": "Hobbies:",
+        "texto": "gosto de futebol, surfe, tênis etc."
+      }
+    ],
+    "photo": "fotos/enrico-hayashi.jpg",
+    "visivelAte": "2026-12-21"
+  },
+  {
+    "type": "newhire",
+    "duration": 16000,
+    "eyebrow": "Novo talento no time",
+    "name": "Matheus Mikami",
+    "role": "Summer Intern | RevOps",
+    "fatos": [
+      {
+        "rotulo": "Curiosidade:",
+        "texto": "cozinho qualquer coisa."
+      },
+      {
+        "rotulo": "Hobby:",
+        "texto": "amo todo e qualquer tipo de esporte."
+      }
+    ],
+    "photo": "fotos/matheus-mikami.jpg",
+    "visivelAte": "2026-12-21"
+  },
+  {
+    "type": "newhire",
+    "duration": 16000,
+    "eyebrow": "Novo talento no time",
+    "name": "Pedro Saccoman",
+    "role": "Summer Intern | Partnerships (Hunting)",
+    "fatos": [
+      {
+        "rotulo": "Curiosidade:",
+        "texto": "estou aprendendo a falar francês."
+      },
+      {
+        "rotulo": "Hobby:",
+        "texto": "dirigir de forma “aventureira”."
+      }
+    ],
+    "photo": "fotos/pedro-saccoman.jpg",
+    "visivelAte": "2026-12-21"
+  },
+  {
     "type": "goal",
     "duration": 20000,
     "eyebrow": "Progresso da meta",
