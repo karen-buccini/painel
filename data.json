@@ -211,8 +211,8 @@
     "eyebrow": "Forecasting closing",
     "showMonth": true,
     "subtitle": "Proposta em aprovação · Abertura de conta · Aguardando ativação",
-    "quenteTotal": 5500000,
-    "mornoTotal": 17875000,
+    "quenteTotal": 6500000,
+    "mornoTotal": 22075000,
     "top3": [
       {
         "name": "Dsplastic Indústria e Comércio de Embalagens",
@@ -221,15 +221,15 @@
         "owner": "Cecília Moreira"
       },
       {
+        "name": "Graef Trading Importacao Exportacao",
+        "value": 1000000,
+        "temp": "quente",
+        "owner": "Josemir Sousa"
+      },
+      {
         "name": "Lifemed Industrial de Equipamentos e Artigos Médicos e Hospitalares",
         "value": 500000,
         "temp": "quente",
-        "owner": "Cecília Moreira"
-      },
-      {
-        "name": "Green Place",
-        "value": 5000000,
-        "temp": "morno",
         "owner": "Cecília Moreira"
       }
     ]
@@ -266,7 +266,7 @@
         "sellers": [
           {
             "name": "Matheus Ferreira",
-            "oportunidades": 4,
+            "oportunidades": 5,
             "color": "var(--gold)",
             "photo": "https://avatars.slack-edge.com/2026-09-24/12142448331717_5490170fdad1ee55fb52_512.jpg",
             "metricLabel": "oportunidades"
@@ -363,9 +363,9 @@
     "duration": 18000,
     "eyebrow": "Parceiros",
     "showMonth": true,
-    "reservas": 44,
-    "parceirosReservaram": 19,
-    "oportunidades": 7,
+    "reservas": 49,
+    "parceirosReservaram": 22,
+    "oportunidades": 8,
     "rankings": [
       {
         "titulo": "Reservas no mês",
@@ -381,9 +381,9 @@
             "logo": "logos/itau.png"
           },
           {
-            "name": "Continental Corporation",
-            "reservas": 4,
-            "logo": "logos/continental.png"
+            "name": "Fidem Bank",
+            "reservas": 5,
+            "logo": "logos/fidem-bank.png"
           }
         ]
       },
@@ -398,7 +398,7 @@
           },
           {
             "name": "Cordier Investimentos",
-            "reservas": 114,
+            "reservas": 115,
             "logo": "logos/cordier.png"
           },
           {
@@ -1343,8 +1343,8 @@
       },
       {
         "tag": "credito",
-        "title": "Crédito aprovado chega a R$ 26,1M no mês",
-        "text": "Soma do limite de crédito aprovado em 11 créditos no mês."
+        "title": "Crédito aprovado chega a R$ 26,5M no mês",
+        "text": "Soma do limite de crédito aprovado em 12 créditos no mês."
       },
       {
         "tag": "evento",
