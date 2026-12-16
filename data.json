@@ -211,9 +211,15 @@
     "eyebrow": "Forecasting closing",
     "showMonth": true,
     "subtitle": "Proposta em aprovação · Abertura de conta · Aguardando ativação",
-    "quenteTotal": 6500000,
-    "mornoTotal": 22075000,
+    "quenteTotal": 11500000,
+    "mornoTotal": 15975000,
     "top3": [
+      {
+        "name": "Ucb da Amazonia",
+        "value": 5000000,
+        "temp": "quente",
+        "owner": "Kaio Oliveira"
+      },
       {
         "name": "Dsplastic Indústria e Comércio de Embalagens",
         "value": 5000000,
@@ -225,12 +231,6 @@
         "value": 1000000,
         "temp": "quente",
         "owner": "Josemir Sousa"
-      },
-      {
-        "name": "Lifemed Industrial de Equipamentos e Artigos Médicos e Hospitalares",
-        "value": 500000,
-        "temp": "quente",
-        "owner": "Cecília Moreira"
       }
     ]
   },
@@ -292,7 +292,7 @@
         "sellers": [
           {
             "name": "Juliane Gadi",
-            "oportunidades": 2,
+            "oportunidades": 4,
             "color": "var(--gold)",
             "photo": "https://avatars.slack-edge.com/2026-10-19/12355347063828_c2aacb6b862e76d3265f_512.png",
             "metricLabel": "oportunidades"
@@ -346,8 +346,8 @@
         ],
         "metrics": [
           {
-            "value": "1",
-            "label": "Container embarcado"
+            "value": "2",
+            "label": "Containers embarcados"
           },
           {
             "value": "0",
@@ -363,9 +363,9 @@
     "duration": 18000,
     "eyebrow": "Parceiros",
     "showMonth": true,
-    "reservas": 49,
+    "reservas": 50,
     "parceirosReservaram": 22,
-    "oportunidades": 8,
+    "oportunidades": 10,
     "rankings": [
       {
         "titulo": "Reservas no mês",
@@ -1343,8 +1343,8 @@
       },
       {
         "tag": "credito",
-        "title": "Crédito aprovado chega a R$ 26,5M no mês",
-        "text": "Soma do limite de crédito aprovado em 12 créditos no mês."
+        "title": "Crédito aprovado chega a R$ 27,0M no mês",
+        "text": "Soma do limite de crédito aprovado em 13 créditos no mês."
       },
       {
         "tag": "evento",
