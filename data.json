@@ -212,7 +212,7 @@
     "showMonth": true,
     "subtitle": "Proposta em aprovação · Abertura de conta · Aguardando ativação",
     "quenteTotal": 11500000,
-    "mornoTotal": 15975000,
+    "mornoTotal": 8475000,
     "top3": [
       {
         "name": "Ucb da Amazonia",
@@ -269,6 +269,13 @@
             "oportunidades": 5,
             "color": "var(--gold)",
             "photo": "https://avatars.slack-edge.com/2026-09-24/12142448331717_5490170fdad1ee55fb52_512.jpg",
+            "metricLabel": "oportunidades"
+          },
+          {
+            "name": "Joana Lopes",
+            "oportunidades": 2,
+            "color": "var(--mint)",
+            "photo": "https://avatars.slack-edge.com/2026-10-05/12228536116099_d2e04b5d768706e2b716_512.png",
             "metricLabel": "oportunidades"
           }
         ]
@@ -363,9 +370,9 @@
     "duration": 18000,
     "eyebrow": "Parceiros",
     "showMonth": true,
-    "reservas": 50,
+    "reservas": 51,
     "parceirosReservaram": 22,
-    "oportunidades": 10,
+    "oportunidades": 12,
     "rankings": [
       {
         "titulo": "Reservas no mês",
@@ -398,7 +405,7 @@
           },
           {
             "name": "Cordier Investimentos",
-            "reservas": 115,
+            "reservas": 116,
             "logo": "logos/cordier.png"
           },
           {
