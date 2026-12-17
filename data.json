@@ -277,6 +277,13 @@
             "color": "var(--mint)",
             "photo": "https://avatars.slack-edge.com/2026-10-05/12228536116099_d2e04b5d768706e2b716_512.png",
             "metricLabel": "oportunidades"
+          },
+          {
+            "name": "Franklin Santos",
+            "oportunidades": 1,
+            "color": "var(--mint)",
+            "photo": "https://avatars.slack-edge.com/2026-08-26/11918136261217_c2a6d290c69afacafab5_512.jpg",
+            "metricLabel": "oportunidades"
           }
         ]
       },
@@ -370,9 +377,9 @@
     "duration": 18000,
     "eyebrow": "Parceiros",
     "showMonth": true,
-    "reservas": 52,
-    "parceirosReservaram": 22,
-    "oportunidades": 12,
+    "reservas": 54,
+    "parceirosReservaram": 23,
+    "oportunidades": 13,
     "rankings": [
       {
         "titulo": "Reservas no mês",
@@ -1350,8 +1357,8 @@
       },
       {
         "tag": "credito",
-        "title": "Crédito aprovado chega a R$ 33,7M no mês",
-        "text": "Soma do limite de crédito aprovado em 15 créditos no mês."
+        "title": "Crédito aprovado chega a R$ 34,7M no mês",
+        "text": "Soma do limite de crédito aprovado em 16 créditos no mês."
       },
       {
         "tag": "evento",
