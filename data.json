@@ -370,7 +370,7 @@
     "duration": 18000,
     "eyebrow": "Parceiros",
     "showMonth": true,
-    "reservas": 51,
+    "reservas": 52,
     "parceirosReservaram": 22,
     "oportunidades": 12,
     "rankings": [
@@ -384,7 +384,7 @@
           },
           {
             "name": "Itaú Unibanco",
-            "reservas": 5,
+            "reservas": 6,
             "logo": "logos/itau.png"
           },
           {
