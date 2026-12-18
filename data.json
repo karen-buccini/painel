@@ -211,7 +211,7 @@
     "eyebrow": "Forecasting closing",
     "showMonth": true,
     "subtitle": "Proposta em aprovação · Abertura de conta · Aguardando ativação",
-    "quenteTotal": 11500000,
+    "quenteTotal": 10500000,
     "mornoTotal": 8475000,
     "top3": [
       {
@@ -227,10 +227,10 @@
         "owner": "Cecília Moreira"
       },
       {
-        "name": "Graef Trading Importacao Exportacao",
-        "value": 1000000,
+        "name": "Lifemed Industrial de Equipamentos e Artigos Médicos e Hospitalares",
+        "value": 500000,
         "temp": "quente",
-        "owner": "Josemir Sousa"
+        "owner": "Cecília Moreira"
       }
     ]
   },
@@ -266,7 +266,7 @@
         "sellers": [
           {
             "name": "Matheus Ferreira",
-            "oportunidades": 5,
+            "oportunidades": 6,
             "color": "var(--gold)",
             "photo": "https://avatars.slack-edge.com/2026-09-24/12142448331717_5490170fdad1ee55fb52_512.jpg",
             "metricLabel": "oportunidades"
@@ -276,13 +276,6 @@
             "oportunidades": 2,
             "color": "var(--mint)",
             "photo": "https://avatars.slack-edge.com/2026-10-05/12228536116099_d2e04b5d768706e2b716_512.png",
-            "metricLabel": "oportunidades"
-          },
-          {
-            "name": "Franklin Santos",
-            "oportunidades": 1,
-            "color": "var(--mint)",
-            "photo": "https://avatars.slack-edge.com/2026-08-26/11918136261217_c2a6d290c69afacafab5_512.jpg",
             "metricLabel": "oportunidades"
           }
         ]
@@ -379,7 +372,7 @@
     "showMonth": true,
     "reservas": 54,
     "parceirosReservaram": 23,
-    "oportunidades": 13,
+    "oportunidades": 15,
     "rankings": [
       {
         "titulo": "Reservas no mês",
@@ -1357,8 +1350,8 @@
       },
       {
         "tag": "credito",
-        "title": "Crédito aprovado chega a R$ 34,7M no mês",
-        "text": "Soma do limite de crédito aprovado em 16 créditos no mês."
+        "title": "Crédito aprovado chega a R$ 37,7M no mês",
+        "text": "Soma do limite de crédito aprovado em 17 créditos no mês."
       },
       {
         "tag": "evento",
