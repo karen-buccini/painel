@@ -266,7 +266,7 @@
         "sellers": [
           {
             "name": "Matheus Ferreira",
-            "oportunidades": 6,
+            "oportunidades": 7,
             "color": "var(--gold)",
             "photo": "https://avatars.slack-edge.com/2026-09-24/12142448331717_5490170fdad1ee55fb52_512.jpg",
             "metricLabel": "oportunidades"
@@ -370,9 +370,9 @@
     "duration": 18000,
     "eyebrow": "Parceiros",
     "showMonth": true,
-    "reservas": 55,
-    "parceirosReservaram": 24,
-    "oportunidades": 15,
+    "reservas": 56,
+    "parceirosReservaram": 25,
+    "oportunidades": 16,
     "rankings": [
       {
         "titulo": "Reservas no mês",
