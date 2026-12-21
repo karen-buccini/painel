@@ -211,8 +211,8 @@
     "eyebrow": "Forecasting closing",
     "showMonth": true,
     "subtitle": "Proposta em aprovação · Abertura de conta · Aguardando ativação",
-    "quenteTotal": 10500000,
-    "mornoTotal": 8475000,
+    "quenteTotal": 10000000,
+    "mornoTotal": 11475000,
     "top3": [
       {
         "name": "Ucb da Amazonia",
@@ -227,10 +227,10 @@
         "owner": "Cecília Moreira"
       },
       {
-        "name": "Lifemed Industrial de Equipamentos e Artigos Médicos e Hospitalares",
-        "value": 500000,
-        "temp": "quente",
-        "owner": "Cecília Moreira"
+        "name": "Grupo Onmnia",
+        "value": 3000000,
+        "temp": "morno",
+        "owner": "Jarbas Vinícius"
       }
     ]
   },
@@ -273,7 +273,7 @@
           },
           {
             "name": "Joana Lopes",
-            "oportunidades": 2,
+            "oportunidades": 5,
             "color": "var(--mint)",
             "photo": "https://avatars.slack-edge.com/2026-10-05/12228536116099_d2e04b5d768706e2b716_512.png",
             "metricLabel": "oportunidades"
@@ -372,7 +372,7 @@
     "showMonth": true,
     "reservas": 56,
     "parceirosReservaram": 25,
-    "oportunidades": 16,
+    "oportunidades": 19,
     "rankings": [
       {
         "titulo": "Reservas no mês",
