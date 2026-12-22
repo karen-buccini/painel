@@ -226,7 +226,7 @@
     "showMonth": true,
     "subtitle": "Proposta em aprovação · Abertura de conta · Aguardando ativação",
     "quenteTotal": 10000000,
-    "mornoTotal": 11475000,
+    "mornoTotal": 11275000,
     "top3": [
       {
         "name": "Ucb da Amazonia",
@@ -384,7 +384,7 @@
     "duration": 18000,
     "eyebrow": "Parceiros",
     "showMonth": true,
-    "reservas": 56,
+    "reservas": 58,
     "parceirosReservaram": 25,
     "oportunidades": 19,
     "rankings": [
@@ -402,9 +402,9 @@
             "logo": "logos/itau.png"
           },
           {
-            "name": "Fidem Bank",
-            "reservas": 5,
-            "logo": "logos/fidem-bank.png"
+            "name": "Target Business Solutions",
+            "reservas": 6,
+            "logo": "logos/target.png"
           }
         ]
       },
@@ -1364,8 +1364,8 @@
       },
       {
         "tag": "credito",
-        "title": "Crédito aprovado chega a R$ 37,7M no mês",
-        "text": "Soma do limite de crédito aprovado em 17 créditos no mês."
+        "title": "Crédito aprovado chega a R$ 39,2M no mês",
+        "text": "Soma do limite de crédito aprovado em 18 créditos no mês."
       },
       {
         "tag": "evento",
