@@ -559,6 +559,12 @@ html,body{
 .neve{position:absolute;inset:0;overflow:hidden;pointer-events:none;}
 .neve i{position:absolute;top:-14px;border-radius:50%;background:#fff;animation:neva linear infinite;}
 @keyframes neva{to{transform:translate(36px,760px);}}
+/* Luzinhas no topo: três grupos de lâmpadas piscando fora de compasso. */
+.luzinhas{position:absolute;left:0;top:0;width:100%;height:auto;pointer-events:none;}
+.luzinhas g{animation:pisca 2.4s ease-in-out infinite;}
+.luzinhas g:nth-of-type(2){animation-delay:-.8s;}
+.luzinhas g:nth-of-type(3){animation-delay:-1.6s;}
+@keyframes pisca{0%,100%{opacity:1;}50%{opacity:.3;}}
 /* QR Code da campanha: quadro branco para o celular ler bem na TV. */
 .campanha-qr{flex-shrink:0;background:#fff;border-radius:24px;padding:22px 22px 16px;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,0.35);}
 .campanha-qr img{width:300px;height:300px;display:block;image-rendering:pixelated;}
@@ -588,6 +594,13 @@ html,body{
   background:radial-gradient(circle, rgba(255,138,42,0.28), transparent 68%);
 }
 .campanha:not(.halloween) .campanha-arte::before{background:radial-gradient(circle, rgba(95,192,233,0.25), transparent 68%);}
+/* Papai Noel maior, na frente da árvore. Vem depois das regras gerais de .e1–.e4. */
+.campanha.festas .campanha-arte{width:400px;height:370px;}
+.campanha.festas .campanha-arte .principal{font-size:270px;left:59%;top:49%;}
+.campanha.festas .campanha-arte .e1{left:14px;top:34px;}
+.campanha.festas .campanha-arte .e2{right:-6px;top:26px;}
+.campanha.festas .campanha-arte .e3{font-size:86px;right:-2px;bottom:4px;}
+.campanha.festas .campanha-arte .e4{font-size:178px;left:-14px;bottom:-4px;}
 .campanha.festas .campanha-arte::before{background:radial-gradient(circle, rgba(245,196,81,0.26), transparent 68%);}
 .campanha-arte span{position:absolute;line-height:1;}
 /* Desenho em imagem (ex.: emojis/1f383.svg) ocupa o mesmo espaço do emoji. */
@@ -1271,7 +1284,26 @@ function isSlideActive(s){
 //
 // IMPORTANTE: ao mexer no index.html, troque a data/número abaixo. É ela que
 // avisa às telas abertas que existe coisa nova.
-const VERSAO_PAINEL = /* versao-do-painel */ '2026-12-22-01';
+const VERSAO_PAINEL = /* versao-do-painel */ '2026-12-22-02';
+
+// Cordão de luzinhas da tela de boas festas: 8 arcos com 4 lâmpadas cada.
+function luzinhasSVG(){
+  const cores = ['#F0616D','#F5C451','#28B665','#5FC0E9'];
+  const grupos = ['', '', ''];
+  let fio = 'M0 4';
+  for(let a=0;a<8;a++){
+    fio += ` Q${a*160+80} 52 ${a*160+160} 4`;
+    [0.14,0.38,0.62,0.86].forEach((t,j)=>{
+      const n = a*4+j, x = a*160 + t*160, y = 4 + 2*t*(1-t)*48, c = cores[n%4];
+      grupos[n%3] += `<circle cx="${x}" cy="${y+12}" r="17" fill="${c}" opacity=".2"/><ellipse cx="${x}" cy="${y+12}" rx="6" ry="8.5" fill="${c}"/><ellipse cx="${x-1.8}" cy="${y+9}" rx="1.5" ry="2.8" fill="#fff" opacity=".7"/>`;
+    });
+  }
+  const soquetes = Array.from({length:32},(_,n)=>{
+    const t = [0.14,0.38,0.62,0.86][n%4];
+    return `<rect x="${Math.floor(n/4)*160+t*160-3}" y="${2+2*t*(1-t)*48}" width="6" height="5" rx="1" fill="#4A5876"/>`;
+  }).join('');
+  return `<svg class="luzinhas" viewBox="0 0 1280 64" aria-hidden="true"><path d="${fio}" fill="none" stroke="#4A5876" stroke-width="2"/>${grupos.map(g=>`<g>${g}</g>`).join('')}${soquetes}</svg>`;
+}
 
 async function conferirVersaoDoPainel(){
   try{
@@ -1792,7 +1824,7 @@ function renderSlide(s){
         ${s.tema==='festas' ? `<div class="neve">${Array.from({length:22},(_,i)=>{
           const t = 4 + (i*7)%5, dur = 9 + (i*5)%8;
           return `<i style="left:${(i*37)%100}%;width:${t}px;height:${t}px;opacity:${0.25+(i%4)*0.12};animation-duration:${dur}s;animation-delay:-${(i*3.7)%dur}s"></i>`;
-        }).join('')}</div>` : ''}
+        }).join('')}</div>${luzinhasSVG()}` : ''}
         <div class="campanha-texto">
           <div class="eyebrow">${eyebrowText(s)}</div>
           <div class="campanha-titulo">${s.titulo}</div>
