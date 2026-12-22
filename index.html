@@ -553,6 +553,12 @@ html,body{
 .campanha{--tema:var(--gold);display:flex;align-items:center;gap:40px;}
 .campanha.halloween{--tema:#FF8A2A;}
 .campanha.azul{--tema:var(--sky);}
+/* Boas festas: dourado e neve caindo atrás do texto (só transform, leve na Mi Box). */
+.campanha.festas{--tema:#F5C451;}
+.campanha.festas .campanha-texto,.campanha.festas .campanha-arte{position:relative;z-index:1;}
+.neve{position:absolute;inset:0;overflow:hidden;pointer-events:none;}
+.neve i{position:absolute;top:-14px;border-radius:50%;background:#fff;animation:neva linear infinite;}
+@keyframes neva{to{transform:translate(36px,760px);}}
 /* QR Code da campanha: quadro branco para o celular ler bem na TV. */
 .campanha-qr{flex-shrink:0;background:#fff;border-radius:24px;padding:22px 22px 16px;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,0.35);}
 .campanha-qr img{width:300px;height:300px;display:block;image-rendering:pixelated;}
@@ -582,6 +588,7 @@ html,body{
   background:radial-gradient(circle, rgba(255,138,42,0.28), transparent 68%);
 }
 .campanha:not(.halloween) .campanha-arte::before{background:radial-gradient(circle, rgba(95,192,233,0.25), transparent 68%);}
+.campanha.festas .campanha-arte::before{background:radial-gradient(circle, rgba(245,196,81,0.26), transparent 68%);}
 .campanha-arte span{position:absolute;line-height:1;}
 /* Desenho em imagem (ex.: emojis/1f383.svg) ocupa o mesmo espaço do emoji. */
 .campanha-arte img{width:1em;height:1em;display:block;}
@@ -1264,7 +1271,7 @@ function isSlideActive(s){
 //
 // IMPORTANTE: ao mexer no index.html, troque a data/número abaixo. É ela que
 // avisa às telas abertas que existe coisa nova.
-const VERSAO_PAINEL = /* versao-do-painel */ '2026-12-14-01';
+const VERSAO_PAINEL = /* versao-do-painel */ '2026-12-22-01';
 
 async function conferirVersaoDoPainel(){
   try{
@@ -1782,6 +1789,10 @@ function renderSlide(s){
     const desenho = (e) => /\.(svg|png)$/i.test(e) ? `<img src="${e}" alt="">` : e;
     return `
       <div class="campanha ${s.tema || ''}">
+        ${s.tema==='festas' ? `<div class="neve">${Array.from({length:22},(_,i)=>{
+          const t = 4 + (i*7)%5, dur = 9 + (i*5)%8;
+          return `<i style="left:${(i*37)%100}%;width:${t}px;height:${t}px;opacity:${0.25+(i%4)*0.12};animation-duration:${dur}s;animation-delay:-${(i*3.7)%dur}s"></i>`;
+        }).join('')}</div>` : ''}
         <div class="campanha-texto">
           <div class="eyebrow">${eyebrowText(s)}</div>
           <div class="campanha-titulo">${s.titulo}</div>

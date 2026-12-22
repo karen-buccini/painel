@@ -1,5 +1,21 @@
 [
   {
+    "type": "campanha",
+    "duration": 16000,
+    "tema": "festas",
+    "eyebrow": "Boas festas",
+    "titulo": "Feliz Natal e um<br>ótimo <em>2027</em>!",
+    "texto": "Que o Natal seja de descanso e boa companhia, e que o ano novo traga saúde, alegria e muitas conquistas. <b>Obrigado por construir a Vixtra com a gente!</b>",
+    "arte": [
+      "emojis/festas-arvore.svg",
+      "emojis/festas-estrela.svg",
+      "emojis/festas-fogos.svg",
+      "emojis/festas-presente.svg",
+      "emojis/festas-brinde.svg"
+    ],
+    "visivelAte": "2027-01-10"
+  },
+  {
     "type": "newhire",
     "duration": 16000,
     "eyebrow": "Novo talento no time",
@@ -201,9 +217,7 @@
         "t": "22/12",
         "v": 247430000
       }
-    ],
-    "metaCarteira": 324000000,
-    "metaCarteiraRotulo": "Carteira em dez/26"
+    ]
   },
   {
     "type": "funnel",
