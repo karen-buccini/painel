@@ -225,19 +225,19 @@
     "eyebrow": "Forecasting closing",
     "showMonth": true,
     "subtitle": "Proposta em aprovação · Abertura de conta · Aguardando ativação",
-    "quenteTotal": 10000000,
-    "mornoTotal": 11275000,
+    "quenteTotal": 3000000,
+    "mornoTotal": 12275000,
     "top3": [
       {
-        "name": "Ucb da Amazonia",
-        "value": 5000000,
+        "name": "Prana Comercio Exterior",
+        "value": 3000000,
         "temp": "quente",
         "owner": "Kaio Oliveira"
       },
       {
         "name": "Dsplastic Indústria e Comércio de Embalagens",
         "value": 5000000,
-        "temp": "quente",
+        "temp": "morno",
         "owner": "Cecília Moreira"
       },
       {
@@ -280,7 +280,7 @@
         "sellers": [
           {
             "name": "Matheus Ferreira",
-            "oportunidades": 7,
+            "oportunidades": 8,
             "color": "var(--gold)",
             "photo": "https://avatars.slack-edge.com/2026-09-24/12142448331717_5490170fdad1ee55fb52_512.jpg",
             "metricLabel": "oportunidades"
@@ -384,9 +384,9 @@
     "duration": 18000,
     "eyebrow": "Parceiros",
     "showMonth": true,
-    "reservas": 58,
-    "parceirosReservaram": 25,
-    "oportunidades": 19,
+    "reservas": 60,
+    "parceirosReservaram": 27,
+    "oportunidades": 20,
     "rankings": [
       {
         "titulo": "Reservas no mês",
