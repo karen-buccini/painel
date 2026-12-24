@@ -169,7 +169,7 @@
     "showMonth": true,
     "subtitle": "Proposta em aprovação · Abertura de conta · Aguardando ativação",
     "quenteTotal": 3000000,
-    "mornoTotal": 12275000,
+    "mornoTotal": 16775000,
     "top3": [
       {
         "name": "Prana Comercio Exterior",
@@ -184,8 +184,8 @@
         "owner": "Cecília Moreira"
       },
       {
-        "name": "Grupo Onmnia",
-        "value": 3000000,
+        "name": "Jetshr",
+        "value": 4500000,
         "temp": "morno",
         "owner": "Jarbas Vinícius"
       }
@@ -1307,8 +1307,8 @@
       },
       {
         "tag": "credito",
-        "title": "Crédito aprovado chega a R$ 39,2M no mês",
-        "text": "Soma do limite de crédito aprovado em 18 créditos no mês."
+        "title": "Crédito aprovado chega a R$ 41,7M no mês",
+        "text": "Soma do limite de crédito aprovado em 20 créditos no mês."
       },
       {
         "tag": "evento",
