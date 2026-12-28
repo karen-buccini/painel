@@ -21,9 +21,10 @@
     "eyebrow": "Progresso da meta",
     "showMonth": true,
     "metaValor": 11000000,
-    "atual": 2869227.78,
-    "clientesAtivados": 1,
+    "atual": 5751249.41,
+    "clientesAtivados": 2,
     "clientesLista": [
+      "Prana Comercio Exterior",
       "Pneu Forte"
     ],
     "periodo": "2026-12"
@@ -168,15 +169,9 @@
     "eyebrow": "Forecasting closing",
     "showMonth": true,
     "subtitle": "Proposta em aprovação · Abertura de conta · Aguardando ativação",
-    "quenteTotal": 3000000,
+    "quenteTotal": 0,
     "mornoTotal": 16775000,
     "top3": [
-      {
-        "name": "Prana Comercio Exterior",
-        "value": 3000000,
-        "temp": "quente",
-        "owner": "Kaio Oliveira"
-      },
       {
         "name": "Dsplastic Indústria e Comércio de Embalagens",
         "value": 5000000,
@@ -186,6 +181,12 @@
       {
         "name": "Jetshr",
         "value": 4500000,
+        "temp": "morno",
+        "owner": "Jarbas Vinícius"
+      },
+      {
+        "name": "Grupo Onmnia",
+        "value": 3000000,
         "temp": "morno",
         "owner": "Jarbas Vinícius"
       }
@@ -203,8 +204,8 @@
         "sellers": [
           {
             "name": "Kaio Oliveira",
-            "value": 2869227.78,
-            "deals": 1,
+            "value": 5751249.41,
+            "deals": 2,
             "color": "var(--gold)",
             "photo": "https://avatars.slack-edge.com/2024-10-22/7905267593719_af4e22e63399aa29662c_512.jpg"
           }
@@ -256,7 +257,7 @@
         "sellers": [
           {
             "name": "Juliane Gadi",
-            "oportunidades": 4,
+            "oportunidades": 5,
             "color": "var(--gold)",
             "photo": "https://avatars.slack-edge.com/2026-10-19/12355347063828_c2aacb6b862e76d3265f_512.png",
             "metricLabel": "oportunidades"
@@ -310,12 +311,12 @@
         ],
         "metrics": [
           {
-            "value": "2",
+            "value": "3",
             "label": "Containers embarcados"
           },
           {
-            "value": "0",
-            "label": "Clientes novos"
+            "value": "1",
+            "label": "Cliente novo"
           }
         ],
         "empilhar": true
@@ -1307,8 +1308,8 @@
       },
       {
         "tag": "credito",
-        "title": "Crédito aprovado chega a R$ 41,7M no mês",
-        "text": "Soma do limite de crédito aprovado em 20 créditos no mês."
+        "title": "Crédito aprovado chega a R$ 44,5M no mês",
+        "text": "Soma do limite de crédito aprovado em 21 créditos no mês."
       },
       {
         "tag": "evento",
