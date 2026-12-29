@@ -1,5 +1,25 @@
 [
   {
+    "type": "celebration",
+    "duration": 16000,
+    "eyebrow": "Novo cliente ativado",
+    "negocioId": "68715816104",
+    "client": "Prana Comércio Exterior",
+    "pessoas": [
+      {
+        "name": "Kaio Oliveira",
+        "photo": "https://avatars.slack-edge.com/2024-10-22/7905267593719_af4e22e63399aa29662c_512.jpg"
+      },
+      {
+        "name": "Fernando Velloso",
+        "photo": "https://avatars.slack-edge.com/2026-08-28/11929341580899_ad448f83f67214a68488_512.jpg"
+      }
+    ],
+    "valorAtivado": 2882021.63,
+    "limiteAprovado": 3000000,
+    "visivelAte": "2027-01-04"
+  },
+  {
     "type": "campanha",
     "duration": 16000,
     "tema": "festas",

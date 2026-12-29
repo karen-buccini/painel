@@ -67,6 +67,7 @@ function mesVigente() {
   return {
     ano,
     mes: mes + 1,
+    dia: agora.getDate(),
     // Propriedades do tipo `date` guardam meia-noite UTC — sem fuso.
     inicioData: String(Date.UTC(ano, mes, 1)),
     fimData: String(Date.UTC(ano, mes + 1, 0)),
@@ -265,6 +266,59 @@ async function ativacoes() {
       .map(([id, v]) => ({ name: nomes[id] || `Owner ${id}`, value: v.valor, deals: v.negocios }))
       .sort((a, b) => b.value - a.value),
   };
+}
+
+/** Devolve os acentos que o CRM perde em caixa alta ("COMERCIO" -> "Comércio"). */
+function acentuar(nome) {
+  const troca = {
+    Comercio: 'Comércio', Importacao: 'Importação', Exportacao: 'Exportação',
+    Distribuicao: 'Distribuição', Industria: 'Indústria', Logistica: 'Logística',
+    Servicos: 'Serviços', Solucoes: 'Soluções', Eletronicos: 'Eletrônicos',
+  };
+  return nome.replace(/[A-Za-z]+/g, (p) => troca[p] || p);
+}
+
+/**
+ * Destaques "Novo cliente ativado": toda ativação dos últimos 7 dias ganha uma
+ * tela na TV (Karen, 29/12/2026). A janela é por data, não por mês: ativação
+ * do dia 28 continua em destaque depois da virada.
+ *
+ * Aparecem o dono do negócio e o "Nome BDR/ Hunter/ Farmer", os mesmos dois do
+ * aviso do Slack. Quem foi desativado no HubSpot fica de fora.
+ */
+async function destaquesDeAtivacao() {
+  const DIA = 864e5;
+  const p = mesVigente();
+  const hoje = Date.UTC(p.ano, p.mes - 1, p.dia); // `date` = meia-noite UTC
+  const negocios = await buscarNegocios(
+    [
+      { propertyName: 'dealstage', operator: 'IN', values: STAGES_ATIVADO },
+      { propertyName: 'data_da_ativacao', operator: 'BETWEEN', value: String(hoje - 7 * DIA), highValue: String(hoje) },
+    ],
+    ['dealname', 'volume_ativado', 'limite_aprovado_credito', 'data_da_ativacao',
+      'hubspot_owner_id', 'nome_bdr__hunter__farmer_']
+  );
+  const nomes = await owners();
+  return negocios
+    .filter((d) => {
+      // Sem o valor a tela sairia pela metade; a próxima rodada tenta de novo.
+      if (num(d.properties.volume_ativado) > 0) return true;
+      console.error(`Aviso: "${d.properties.dealname}" foi ativado sem valor; a tela sai quando o valor for preenchido.`);
+      return false;
+    })
+    .sort((a, b) => a.properties.data_da_ativacao.localeCompare(b.properties.data_da_ativacao))
+    .map((d) => {
+      const ids = [...new Set([d.properties.hubspot_owner_id, d.properties.nome_bdr__hunter__farmer_])];
+      const ate = new Date(Date.parse(d.properties.data_da_ativacao.slice(0, 10)) + 7 * DIA);
+      return {
+        negocioId: d.id,
+        client: acentuar(nomeDeCliente(d.properties.dealname)),
+        pessoas: ids.filter((id) => id && nomes[id]).map((id) => ({ name: nomes[id].trim() })),
+        valorAtivado: num(d.properties.volume_ativado),
+        limiteAprovado: num(d.properties.limite_aprovado_credito) || null,
+        visivelAte: ate.toISOString().slice(0, 10),
+      };
+    });
 }
 
 /**
@@ -722,6 +776,12 @@ async function main() {
   // segundo da API de busca e alguem levava 429. O trabalho todo leva poucos
   // segundos de qualquer forma.
   const ativados = await ativacoes();
+  let destaques = null;
+  try {
+    destaques = await destaquesDeAtivacao();
+  } catch (e) {
+    console.error('Aviso: não consegui ler as ativações para os destaques:', e.message);
+  }
   const closing = await forecastingClosing();
   const farmer = await forecastingFarmer();
   const farmingParcerias = await parceriasFarming();
@@ -750,7 +810,7 @@ async function main() {
 
   // Resumo no log da rotina. Sem isto, uma consulta que volta vazia so
   // aparece quando alguem nota a coluna sumida na TV.
-  console.error(`[${p.ano}-${String(p.mes).padStart(2,"0")}] ativacoes=${ativados.clientesAtivados} ` +
+  console.error(`[${p.ano}-${String(p.mes).padStart(2,"0")}] ativacoes=${ativados.clientesAtivados} destaques=${destaques ? destaques.length : 'falhou'} ` +
     `closing=${closing.top3.length} farmer=${Object.entries(farmer).map(([k,v])=>k+":"+v.length).join(",")} ` +
     `parcerias=${farmingParcerias.length} retargeting=${retg.length} frete=${frt.containers}cont/${frt.clientesNovos}novos ` +
     `credito=${credito ? credito.quantidade + ':' + credito.valor : 'falhou'} ` +
@@ -761,6 +821,7 @@ async function main() {
     geradoEm: new Date().toISOString(),
     periodo: `${p.ano}-${String(p.mes).padStart(2, '0')}`,
     ativados,
+    destaques,
     pipeline: closing,
     forecastingFarmer: farmer,
     parcerias: { farming: farmingParcerias },

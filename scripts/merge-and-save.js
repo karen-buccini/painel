@@ -6,7 +6,8 @@
  *
  * Só os campos automatizados são tocados. Tudo que continua manual —
  * aniversariantes, aniversários de casa, novo talento, novidades da
- * empresa, celebração de ativação, cotação de moedas — fica intacto.
+ * empresa, cotação de moedas — fica intacto. A celebração de ativação é
+ * criada aqui; depois de criada, nome e pessoas podem ser editados à mão.
  *
  * Uso:
  *   node scripts/fetch-hubspot.js > /tmp/hubspot.json
@@ -175,6 +176,45 @@ function podarVencidos(slides) {
   return { fica, removidos };
 }
 
+/**
+ * Garante uma tela "Novo cliente ativado" para cada ativação recente.
+ *
+ * O slide é reconhecido pelo id do negócio (ou pelo nome do cliente, quando foi
+ * feito à mão), então rodar de novo não duplica. Num slide que já existe só o
+ * valor e o limite são atualizados: nome e pessoas corrigidos à mão ficam.
+ */
+function aplicarDestaques(slides, destaques, elenco) {
+  const chave = (n) => String(n || '').normalize('NFD').replace(/[^A-Za-z0-9]/g, '').toLowerCase();
+  const criados = [];
+  for (const d of destaques || []) {
+    const existente = slides.find((s) => s.type === 'celebration' &&
+      (s.negocioId ? s.negocioId === d.negocioId : chave(s.client) === chave(d.client)));
+    if (existente) {
+      existente.negocioId = d.negocioId;
+      existente.valorAtivado = d.valorAtivado;
+      if (d.limiteAprovado) existente.limiteAprovado = d.limiteAprovado;
+      continue;
+    }
+    const pessoas = d.pessoas.length ? d.pessoas : [{ name: 'Time comercial' }];
+    slides.unshift({
+      type: 'celebration',
+      duration: 16000,
+      eyebrow: 'Novo cliente ativado',
+      negocioId: d.negocioId,
+      client: d.client,
+      pessoas: pessoas.map((p) => {
+        const { photo } = elenco[p.name.toLowerCase()] || {};
+        return photo ? { name: p.name, photo } : { name: p.name };
+      }),
+      valorAtivado: d.valorAtivado,
+      limiteAprovado: d.limiteAprovado,
+      visivelAte: d.visivelAte,
+    });
+    criados.push(d.client);
+  }
+  return criados;
+}
+
 function main() {
   const slides = readJSON(dataJsonPath, []);
   if (!Array.isArray(slides) || slides.length === 0) {
@@ -220,6 +260,10 @@ function main() {
         mudancas.push('meta do mês');
       }
     }
+
+    // --- Tela de cada ativação ---------------------------------------
+    const criados = aplicarDestaques(slides, hubspot.destaques, elenco);
+    if (criados.length) mudancas.push('nova tela de ativação: ' + criados.join(', '));
 
     // --- Forecasting closing -----------------------------------------
     const funnel = findSlide(slides, 'funnel');
