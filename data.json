@@ -190,14 +190,8 @@
     "showMonth": true,
     "subtitle": "Proposta em aprovação · Abertura de conta · Aguardando ativação",
     "quenteTotal": 0,
-    "mornoTotal": 16775000,
+    "mornoTotal": 11775000,
     "top3": [
-      {
-        "name": "Dsplastic Indústria e Comércio de Embalagens",
-        "value": 5000000,
-        "temp": "morno",
-        "owner": "Cecília Moreira"
-      },
       {
         "name": "Jetshr",
         "value": 4500000,
@@ -207,6 +201,12 @@
       {
         "name": "Grupo Onmnia",
         "value": 3000000,
+        "temp": "morno",
+        "owner": "Jarbas Vinícius"
+      },
+      {
+        "name": "(blips) Ideal Commerce",
+        "value": 2000000,
         "temp": "morno",
         "owner": "Jarbas Vinícius"
       }
