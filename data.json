@@ -287,15 +287,15 @@
         ],
         "metrics": [
           {
-            "value": "R$ 463.529",
+            "value": "R$ 34.657.530",
             "label": "Volume total"
           },
           {
-            "value": "1",
+            "value": "29",
             "label": "Clientes"
           },
           {
-            "value": "2",
+            "value": "120",
             "label": "Transações"
           }
         ]
