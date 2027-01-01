@@ -41,13 +41,10 @@
     "eyebrow": "Progresso da meta",
     "showMonth": true,
     "metaValor": 11000000,
-    "atual": 5751249.41,
-    "clientesAtivados": 2,
-    "clientesLista": [
-      "Prana Comercio Exterior",
-      "Pneu Forte"
-    ],
-    "periodo": "2026-12"
+    "atual": 0,
+    "clientesAtivados": 0,
+    "clientesLista": [],
+    "periodo": "2027-01"
   },
   {
     "type": "wallet",
@@ -189,9 +186,28 @@
     "eyebrow": "Forecasting closing",
     "showMonth": true,
     "subtitle": "Proposta em aprovação · Abertura de conta · Aguardando ativação",
-    "quenteTotal": 0,
-    "mornoTotal": 0,
-    "top3": []
+    "quenteTotal": 2000000,
+    "mornoTotal": 24775000,
+    "top3": [
+      {
+        "name": "Nexofour Importacao & Exportacao",
+        "value": 1500000,
+        "temp": "quente",
+        "owner": "Josemir Sousa"
+      },
+      {
+        "name": "Lifemed Industrial de Equipamentos e Artigos Médicos e Hospitalares",
+        "value": 500000,
+        "temp": "quente",
+        "owner": "Cecília Moreira"
+      },
+      {
+        "name": "Dsplastic Indústria e Comércio de Embalagens",
+        "value": 5000000,
+        "temp": "morno",
+        "owner": "Cecília Moreira"
+      }
+    ]
   },
   {
     "type": "ranking",
@@ -202,15 +218,7 @@
     "divisions": [
       {
         "name": "Closing",
-        "sellers": [
-          {
-            "name": "Kaio Oliveira",
-            "value": 5751249.41,
-            "deals": 2,
-            "color": "var(--gold)",
-            "photo": "https://avatars.slack-edge.com/2024-10-22/7905267593719_af4e22e63399aa29662c_512.jpg"
-          }
-        ]
+        "sellers": []
       }
     ]
   },
@@ -222,48 +230,17 @@
     "divisions": [
       {
         "name": "Parcerias · Farming",
-        "sellers": [
-          {
-            "name": "Matheus Ferreira",
-            "oportunidades": 8.5,
-            "color": "var(--gold)",
-            "photo": "https://avatars.slack-edge.com/2026-09-24/12142448331717_5490170fdad1ee55fb52_512.jpg",
-            "metricLabel": "oportunidades"
-          },
-          {
-            "name": "Joana Lopes",
-            "oportunidades": 5,
-            "color": "var(--mint)",
-            "photo": "https://avatars.slack-edge.com/2026-10-05/12228536116099_d2e04b5d768706e2b716_512.png",
-            "metricLabel": "oportunidades"
-          }
-        ]
+        "sellers": []
       },
       {
         "name": "Parcerias · Onboarding",
-        "sellers": [
-          {
-            "name": "Amanda Pczbiowski",
-            "oportunidades": 1,
-            "color": "var(--coral)",
-            "photo": "https://avatars.slack-edge.com/2026-07-27/11667432337943_1d36f0d0eb8c7a0aeda4_original.png",
-            "metricLabel": "oportunidades"
-          }
-        ],
+        "sellers": [],
         "selo": "Meta batida",
         "seloAte": "2026-11-30"
       },
       {
         "name": "Retargeting",
-        "sellers": [
-          {
-            "name": "Juliane Gadi",
-            "oportunidades": 5,
-            "color": "var(--gold)",
-            "photo": "https://avatars.slack-edge.com/2026-10-19/12355347063828_c2aacb6b862e76d3265f_512.png",
-            "metricLabel": "oportunidades"
-          }
-        ],
+        "sellers": [],
         "selo": "Meta batida",
         "seloAte": "2026-11-30",
         "empilhar": true
@@ -285,20 +262,6 @@
               }
             ]
           }
-        ],
-        "metrics": [
-          {
-            "value": "R$ 34.657.530",
-            "label": "Volume total"
-          },
-          {
-            "value": "29",
-            "label": "Clientes"
-          },
-          {
-            "value": "120",
-            "label": "Transações"
-          }
         ]
       },
       {
@@ -312,12 +275,12 @@
         ],
         "metrics": [
           {
-            "value": "3",
+            "value": "0",
             "label": "Containers embarcados"
           },
           {
-            "value": "1",
-            "label": "Cliente novo"
+            "value": "0",
+            "label": "Clientes novos"
           }
         ],
         "empilhar": true
@@ -329,86 +292,29 @@
     "duration": 18000,
     "eyebrow": "Parceiros",
     "showMonth": true,
-    "reservas": 61,
-    "parceirosReservaram": 27,
-    "oportunidades": 21,
+    "reservas": 0,
+    "parceirosReservaram": 0,
+    "oportunidades": 0,
     "rankings": [
       {
         "titulo": "Reservas no mês",
         "tipo": "reservas",
-        "lista": [
-          {
-            "name": "Tax Group",
-            "reservas": 11
-          },
-          {
-            "name": "Itaú Unibanco",
-            "reservas": 6,
-            "logo": "logos/itau.png"
-          },
-          {
-            "name": "Target Business Solutions",
-            "reservas": 6,
-            "logo": "logos/target.png"
-          }
-        ]
+        "lista": []
       },
       {
-        "titulo": "Reservas em 2026",
+        "titulo": "Reservas em 2027",
         "tipo": "reservas",
-        "lista": [
-          {
-            "name": "XP Investimentos",
-            "reservas": 136,
-            "logo": "logos/xp.png"
-          },
-          {
-            "name": "Cordier Investimentos",
-            "reservas": 116,
-            "logo": "logos/cordier.png"
-          },
-          {
-            "name": "Manchester Investimentos",
-            "reservas": 80,
-            "logo": "logos/manchester.png"
-          }
-        ]
+        "lista": []
       },
       {
         "titulo": "Ativações no mês",
         "tipo": "ativacoes",
-        "lista": [
-          {
-            "name": "EQI",
-            "ativacoes": 1,
-            "volume": 2869227.78,
-            "logo": "logos/eqi.png"
-          }
-        ]
+        "lista": []
       },
       {
-        "titulo": "Ativações em 2026",
+        "titulo": "Ativações em 2027",
         "tipo": "ativacoes",
-        "lista": [
-          {
-            "name": "Cordier Investimentos",
-            "ativacoes": 5,
-            "volume": 9763652.63,
-            "logo": "logos/cordier.png"
-          },
-          {
-            "name": "First",
-            "ativacoes": 5,
-            "volume": 3053573.93,
-            "logo": "logos/first.png"
-          },
-          {
-            "name": "Faz Capital",
-            "ativacoes": 4,
-            "volume": 2553502.56,
-            "logo": "logos/faz-capital.png"
-          }
-        ]
+        "lista": []
       }
     ]
   },
@@ -1309,8 +1215,8 @@
       },
       {
         "tag": "credito",
-        "title": "Crédito aprovado chega a R$ 44,5M no mês",
-        "text": "Soma do limite de crédito aprovado em 21 créditos no mês."
+        "title": "Crédito aprovado no mês: em apuração",
+        "text": "Soma do limite de crédito aprovado no mês."
       },
       {
         "tag": "evento",
